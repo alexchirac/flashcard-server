@@ -1,0 +1,4992 @@
+{
+  "decks": [
+    {
+      "id": 1,
+      "name": "default",
+      "created_at": "2025-12-21 17:18:51"
+    },
+    {
+      "id": 4,
+      "name": "deck 1",
+      "created_at": "2025-12-21 17:34:08"
+    },
+    {
+      "id": 6,
+      "name": "deck 2",
+      "created_at": "2025-12-21 17:52:32"
+    },
+    {
+      "id": 15,
+      "name": "deck 3",
+      "created_at": "2025-12-21 18:26:26"
+    },
+    {
+      "id": 16,
+      "name": "deck 4",
+      "created_at": "2025-12-21 19:41:59"
+    },
+    {
+      "id": 17,
+      "name": "deck 5",
+      "created_at": "2025-12-21 19:52:31"
+    },
+    {
+      "id": 18,
+      "name": "Decks 1-5",
+      "created_at": "2025-12-21 22:39:25"
+    },
+    {
+      "id": 20,
+      "name": "deck 6",
+      "created_at": "2025-12-22 16:28:44"
+    },
+    {
+      "id": 21,
+      "name": "deck 7",
+      "created_at": "2025-12-22 16:42:31"
+    },
+    {
+      "id": 24,
+      "name": "deck 8",
+      "created_at": "2025-12-24 18:23:06"
+    },
+    {
+      "id": 25,
+      "name": "deck 9",
+      "created_at": "2025-12-24 18:41:02"
+    },
+    {
+      "id": 26,
+      "name": "deck 10",
+      "created_at": "2025-12-24 19:35:48"
+    },
+    {
+      "id": 31,
+      "name": "Decks 6-10",
+      "created_at": "2026-01-03 16:03:27"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": 3,
+      "deck_id": 4,
+      "question": "abound",
+      "answer": "be present in large quantities",
+      "created_at": "2025-12-21 17:34:27",
+      "enabled": 1
+    },
+    {
+      "id": 4,
+      "deck_id": 4,
+      "question": "amorphous",
+      "answer": "lacking structure; unclear",
+      "created_at": "2025-12-21 17:44:01",
+      "enabled": 1
+    },
+    {
+      "id": 5,
+      "deck_id": 4,
+      "question": "austere",
+      "answer": "strict and stern in character; lacking luxury",
+      "created_at": "2025-12-21 17:44:31",
+      "enabled": 1
+    },
+    {
+      "id": 6,
+      "deck_id": 4,
+      "question": "belie",
+      "answer": "give a false impression/mask",
+      "created_at": "2025-12-21 17:44:53",
+      "enabled": 1
+    },
+    {
+      "id": 7,
+      "deck_id": 4,
+      "question": "capricious",
+      "answer": "having varying moods; fickle",
+      "created_at": "2025-12-21 17:45:13",
+      "enabled": 1
+    },
+    {
+      "id": 8,
+      "deck_id": 4,
+      "question": "congenial",
+      "answer": "likable and friendly due to shared interests",
+      "created_at": "2025-12-21 17:45:41",
+      "enabled": 1
+    },
+    {
+      "id": 9,
+      "deck_id": 4,
+      "question": "conspicuous",
+      "answer": "easily noticed",
+      "created_at": "2025-12-21 17:45:58",
+      "enabled": 1
+    },
+    {
+      "id": 10,
+      "deck_id": 4,
+      "question": "cursory",
+      "answer": "lacking effort; without care",
+      "created_at": "2025-12-21 17:46:15",
+      "enabled": 1
+    },
+    {
+      "id": 11,
+      "deck_id": 4,
+      "question": "daunting",
+      "answer": "scary of frightening",
+      "created_at": "2025-12-21 17:46:35",
+      "enabled": 1
+    },
+    {
+      "id": 12,
+      "deck_id": 4,
+      "question": "deify",
+      "answer": "look up to someone as a god",
+      "created_at": "2025-12-21 17:46:53",
+      "enabled": 1
+    },
+    {
+      "id": 13,
+      "deck_id": 4,
+      "question": "disseminate",
+      "answer": "distribute or circulate broadly",
+      "created_at": "2025-12-21 17:47:19",
+      "enabled": 1
+    },
+    {
+      "id": 14,
+      "deck_id": 4,
+      "question": "flout",
+      "answer": "break a rule without guilt",
+      "created_at": "2025-12-21 17:47:39",
+      "enabled": 1
+    },
+    {
+      "id": 15,
+      "deck_id": 4,
+      "question": "humdrum",
+      "answer": "boring",
+      "created_at": "2025-12-21 17:47:57",
+      "enabled": 1
+    },
+    {
+      "id": 16,
+      "deck_id": 4,
+      "question": "loquacious",
+      "answer": "likely to talk a lot",
+      "created_at": "2025-12-21 17:48:25",
+      "enabled": 1
+    },
+    {
+      "id": 17,
+      "deck_id": 4,
+      "question": "misanthropic",
+      "answer": "having a distaste for humans and society",
+      "created_at": "2025-12-21 17:48:56",
+      "enabled": 1
+    },
+    {
+      "id": 18,
+      "deck_id": 4,
+      "question": "misnomer",
+      "answer": "a misleading or inaccurate name",
+      "created_at": "2025-12-21 17:49:14",
+      "enabled": 1
+    },
+    {
+      "id": 19,
+      "deck_id": 4,
+      "question": "obsequious",
+      "answer": "excessively submissive to authority",
+      "created_at": "2025-12-21 17:49:43",
+      "enabled": 1
+    },
+    {
+      "id": 20,
+      "deck_id": 4,
+      "question": "placate",
+      "answer": "decrease someone's anger or other negative emotion",
+      "created_at": "2025-12-21 17:50:14",
+      "enabled": 1
+    },
+    {
+      "id": 21,
+      "deck_id": 4,
+      "question": "proclivity",
+      "answer": "a fondness or liking for something",
+      "created_at": "2025-12-21 17:50:44",
+      "enabled": 1
+    },
+    {
+      "id": 22,
+      "deck_id": 4,
+      "question": "quixotic",
+      "answer": "excessively visionary",
+      "created_at": "2025-12-21 17:51:04",
+      "enabled": 1
+    },
+    {
+      "id": 23,
+      "deck_id": 4,
+      "question": "spendthrift",
+      "answer": "someone who spends money recklessly",
+      "created_at": "2025-12-21 17:51:27",
+      "enabled": 1
+    },
+    {
+      "id": 24,
+      "deck_id": 4,
+      "question": "taciturn",
+      "answer": "of few words, speaking little",
+      "created_at": "2025-12-21 17:51:48",
+      "enabled": 1
+    },
+    {
+      "id": 25,
+      "deck_id": 8,
+      "question": "Alla",
+      "answer": "5",
+      "created_at": "2025-12-21 17:57:59",
+      "enabled": 1
+    },
+    {
+      "id": 26,
+      "deck_id": 8,
+      "question": "LLLa",
+      "answer": "1",
+      "created_at": "2025-12-21 17:57:59",
+      "enabled": 1
+    },
+    {
+      "id": 27,
+      "deck_id": 7,
+      "question": "Asda",
+      "answer": "fasdf",
+      "created_at": "2025-12-21 17:58:52",
+      "enabled": 1
+    },
+    {
+      "id": 30,
+      "deck_id": 11,
+      "question": "Asda",
+      "answer": "fasdf",
+      "created_at": "2025-12-21 18:07:15",
+      "enabled": 1
+    },
+    {
+      "id": 31,
+      "deck_id": 6,
+      "question": "adulterate",
+      "answer": "damage the quality of; corrupt",
+      "created_at": "2025-12-21 18:17:28",
+      "enabled": 1
+    },
+    {
+      "id": 32,
+      "deck_id": 6,
+      "question": "advocate",
+      "answer": "support; be in favor of; someone who supports a cause",
+      "created_at": "2025-12-21 18:17:28",
+      "enabled": 1
+    },
+    {
+      "id": 33,
+      "deck_id": 6,
+      "question": "aggrandize",
+      "answer": "enhance one's power or standing",
+      "created_at": "2025-12-21 18:17:28",
+      "enabled": 1
+    },
+    {
+      "id": 34,
+      "deck_id": 6,
+      "question": "alacrity",
+      "answer": "eagerness to do something",
+      "created_at": "2025-12-21 18:17:28",
+      "enabled": 1
+    },
+    {
+      "id": 35,
+      "deck_id": 6,
+      "question": "ambivalent",
+      "answer": "having conflicting emotions",
+      "created_at": "2025-12-21 18:17:28",
+      "enabled": 1
+    },
+    {
+      "id": 36,
+      "deck_id": 6,
+      "question": "ameliorate",
+      "answer": "improve a bad feeling or bad situation",
+      "created_at": "2025-12-21 18:17:29",
+      "enabled": 1
+    },
+    {
+      "id": 37,
+      "deck_id": 6,
+      "question": "amenable",
+      "answer": "receptive to change",
+      "created_at": "2025-12-21 18:17:29",
+      "enabled": 1
+    },
+    {
+      "id": 38,
+      "deck_id": 6,
+      "question": "anachronistic",
+      "answer": "of the wrong time or era",
+      "created_at": "2025-12-21 18:17:29",
+      "enabled": 1
+    },
+    {
+      "id": 39,
+      "deck_id": 6,
+      "question": "audacious",
+      "answer": "bold; unafraid of risks; rude",
+      "created_at": "2025-12-21 18:17:29",
+      "enabled": 1
+    },
+    {
+      "id": 40,
+      "deck_id": 6,
+      "question": "brazen",
+      "answer": "shameless and excessively forward",
+      "created_at": "2025-12-21 18:17:29",
+      "enabled": 1
+    },
+    {
+      "id": 41,
+      "deck_id": 6,
+      "question": "candid",
+      "answer": "honest; without deception",
+      "created_at": "2025-12-21 18:17:29",
+      "enabled": 1
+    },
+    {
+      "id": 42,
+      "deck_id": 6,
+      "question": "castigate",
+      "answer": "scold someone harshly",
+      "created_at": "2025-12-21 18:17:29",
+      "enabled": 1
+    },
+    {
+      "id": 43,
+      "deck_id": 6,
+      "question": "caustic",
+      "answer": "hostile and bitter; corrosive; acidic",
+      "created_at": "2025-12-21 18:17:29",
+      "enabled": 1
+    },
+    {
+      "id": 44,
+      "deck_id": 6,
+      "question": "construe",
+      "answer": "understand something subjectively",
+      "created_at": "2025-12-21 18:17:29",
+      "enabled": 1
+    },
+    {
+      "id": 45,
+      "deck_id": 6,
+      "question": "contrite",
+      "answer": "feeling regretful or guilty",
+      "created_at": "2025-12-21 18:17:29",
+      "enabled": 1
+    },
+    {
+      "id": 46,
+      "deck_id": 6,
+      "question": "convoluted",
+      "answer": "difficult to understand",
+      "created_at": "2025-12-21 18:17:29",
+      "enabled": 1
+    },
+    {
+      "id": 47,
+      "deck_id": 6,
+      "question": "covet",
+      "answer": "strongly desire",
+      "created_at": "2025-12-21 18:17:29",
+      "enabled": 1
+    },
+    {
+      "id": 48,
+      "deck_id": 6,
+      "question": "craven",
+      "answer": "lacking bravery",
+      "created_at": "2025-12-21 18:17:29",
+      "enabled": 1
+    },
+    {
+      "id": 49,
+      "deck_id": 6,
+      "question": "decorum",
+      "answer": "politeness",
+      "created_at": "2025-12-21 18:17:29",
+      "enabled": 1
+    },
+    {
+      "id": 50,
+      "deck_id": 6,
+      "question": "deft",
+      "answer": "highly proficient; skilled",
+      "created_at": "2025-12-21 18:17:29",
+      "enabled": 1
+    },
+    {
+      "id": 51,
+      "deck_id": 6,
+      "question": "demur",
+      "answer": "hesitate or object",
+      "created_at": "2025-12-21 18:17:29",
+      "enabled": 1
+    },
+    {
+      "id": 52,
+      "deck_id": 6,
+      "question": "derivative",
+      "answer": "based on someone else's work",
+      "created_at": "2025-12-21 18:17:29",
+      "enabled": 1
+    },
+    {
+      "id": 53,
+      "deck_id": 6,
+      "question": "dessicate",
+      "answer": "dry out",
+      "created_at": "2025-12-21 18:17:29",
+      "enabled": 1
+    },
+    {
+      "id": 54,
+      "deck_id": 6,
+      "question": "diatribe",
+      "answer": "an angry rant",
+      "created_at": "2025-12-21 18:17:29",
+      "enabled": 1
+    },
+    {
+      "id": 55,
+      "deck_id": 6,
+      "question": "incredulous",
+      "answer": "doubtful and disbelieving",
+      "created_at": "2025-12-21 18:17:29",
+      "enabled": 1
+    },
+    {
+      "id": 56,
+      "deck_id": 6,
+      "question": "ingenuous",
+      "answer": "naive and lacking experience",
+      "created_at": "2025-12-21 18:17:29",
+      "enabled": 1
+    },
+    {
+      "id": 57,
+      "deck_id": 15,
+      "question": "abate",
+      "answer": "decrease in intensity",
+      "created_at": "2025-12-21 18:36:18",
+      "enabled": 1
+    },
+    {
+      "id": 58,
+      "deck_id": 15,
+      "question": "abjure",
+      "answer": "strongly reject",
+      "created_at": "2025-12-21 18:36:18",
+      "enabled": 1
+    },
+    {
+      "id": 59,
+      "deck_id": 15,
+      "question": "artless",
+      "answer": "plain and simple; lacking skill",
+      "created_at": "2025-12-21 18:36:18",
+      "enabled": 1
+    },
+    {
+      "id": 60,
+      "deck_id": 15,
+      "question": "ascetic",
+      "answer": "very strict and lacking luxury",
+      "created_at": "2025-12-21 18:36:18",
+      "enabled": 1
+    },
+    {
+      "id": 61,
+      "deck_id": 15,
+      "question": "assuage",
+      "answer": "decrease a negative feeling",
+      "created_at": "2025-12-21 18:36:18",
+      "enabled": 1
+    },
+    {
+      "id": 62,
+      "deck_id": 15,
+      "question": "bucolic",
+      "answer": "associated with rural life",
+      "created_at": "2025-12-21 18:36:18",
+      "enabled": 1
+    },
+    {
+      "id": 63,
+      "deck_id": 15,
+      "question": "burgeon",
+      "answer": "quickly increase or grow",
+      "created_at": "2025-12-21 18:36:18",
+      "enabled": 1
+    },
+    {
+      "id": 64,
+      "deck_id": 15,
+      "question": "cacophonous",
+      "answer": "extremely noisy",
+      "created_at": "2025-12-21 18:36:18",
+      "enabled": 1
+    },
+    {
+      "id": 65,
+      "deck_id": 15,
+      "question": "canonize",
+      "answer": "treat like a god",
+      "created_at": "2025-12-21 18:36:18",
+      "enabled": 1
+    },
+    {
+      "id": 66,
+      "deck_id": 15,
+      "question": "censure",
+      "answer": "strongly criticize or disapprove",
+      "created_at": "2025-12-21 18:36:18",
+      "enabled": 1
+    },
+    {
+      "id": 67,
+      "deck_id": 15,
+      "question": "chicanery",
+      "answer": "using deception to attain a goal",
+      "created_at": "2025-12-21 18:36:18",
+      "enabled": 1
+    },
+    {
+      "id": 68,
+      "deck_id": 15,
+      "question": "coalesce",
+      "answer": "bring elements together",
+      "created_at": "2025-12-21 18:36:18",
+      "enabled": 1
+    },
+    {
+      "id": 69,
+      "deck_id": 15,
+      "question": "cogent",
+      "answer": "persuasive and clear; compelling",
+      "created_at": "2025-12-21 18:36:18",
+      "enabled": 1
+    },
+    {
+      "id": 70,
+      "deck_id": 15,
+      "question": "compelling",
+      "answer": "persuasive and clear",
+      "created_at": "2025-12-21 18:36:18",
+      "enabled": 1
+    },
+    {
+      "id": 71,
+      "deck_id": 15,
+      "question": "contend",
+      "answer": "argue a certain point of view; compete",
+      "created_at": "2025-12-21 18:36:18",
+      "enabled": 1
+    },
+    {
+      "id": 72,
+      "deck_id": 15,
+      "question": "copious",
+      "answer": "existing in great supply",
+      "created_at": "2025-12-21 18:36:18",
+      "enabled": 1
+    },
+    {
+      "id": 73,
+      "deck_id": 15,
+      "question": "deference",
+      "answer": "high regard and respect; esteem",
+      "created_at": "2025-12-21 18:36:18",
+      "enabled": 1
+    },
+    {
+      "id": 74,
+      "deck_id": 15,
+      "question": "desultory",
+      "answer": "unplanned; without enthusiasm",
+      "created_at": "2025-12-21 18:36:18",
+      "enabled": 1
+    },
+    {
+      "id": 75,
+      "deck_id": 15,
+      "question": "diffident",
+      "answer": "reserved or shy",
+      "created_at": "2025-12-21 18:36:18",
+      "enabled": 1
+    },
+    {
+      "id": 76,
+      "deck_id": 15,
+      "question": "dilatory",
+      "answer": "slow and unhurried",
+      "created_at": "2025-12-21 18:36:18",
+      "enabled": 1
+    },
+    {
+      "id": 77,
+      "deck_id": 15,
+      "question": "equivocate",
+      "answer": "avoid taking a stance",
+      "created_at": "2025-12-21 18:36:18",
+      "enabled": 1
+    },
+    {
+      "id": 78,
+      "deck_id": 15,
+      "question": "polarize",
+      "answer": "separate into two opposing groups",
+      "created_at": "2025-12-21 18:36:18",
+      "enabled": 1
+    },
+    {
+      "id": 79,
+      "deck_id": 15,
+      "question": "prodigal",
+      "answer": "carelessly wasteful; extravagant",
+      "created_at": "2025-12-21 18:36:18",
+      "enabled": 1
+    },
+    {
+      "id": 80,
+      "deck_id": 15,
+      "question": "verbose",
+      "answer": "excessively talkative",
+      "created_at": "2025-12-21 18:36:18",
+      "enabled": 1
+    },
+    {
+      "id": 81,
+      "deck_id": 16,
+      "question": "corroborate",
+      "answer": "lend support to",
+      "created_at": "2025-12-21 19:51:48",
+      "enabled": 1
+    },
+    {
+      "id": 82,
+      "deck_id": 16,
+      "question": "disparate",
+      "answer": "different or contrasting",
+      "created_at": "2025-12-21 19:51:48",
+      "enabled": 1
+    },
+    {
+      "id": 83,
+      "deck_id": 16,
+      "question": "emulate",
+      "answer": "imitate",
+      "created_at": "2025-12-21 19:51:48",
+      "enabled": 1
+    },
+    {
+      "id": 84,
+      "deck_id": 16,
+      "question": "enervate",
+      "answer": "sap the energy out of someone",
+      "created_at": "2025-12-21 19:51:48",
+      "enabled": 1
+    },
+    {
+      "id": 85,
+      "deck_id": 16,
+      "question": "fervid",
+      "answer": "excessively energetic or eager",
+      "created_at": "2025-12-21 19:51:48",
+      "enabled": 1
+    },
+    {
+      "id": 86,
+      "deck_id": 16,
+      "question": "garrulous",
+      "answer": "tending to talk to much",
+      "created_at": "2025-12-21 19:51:48",
+      "enabled": 1
+    },
+    {
+      "id": 87,
+      "deck_id": 16,
+      "question": "incendiary",
+      "answer": "provocative",
+      "created_at": "2025-12-21 19:51:48",
+      "enabled": 1
+    },
+    {
+      "id": 88,
+      "deck_id": 16,
+      "question": "inimical",
+      "answer": "damaging; hostile in manner or tone",
+      "created_at": "2025-12-21 19:51:48",
+      "enabled": 1
+    },
+    {
+      "id": 89,
+      "deck_id": 16,
+      "question": "intimate",
+      "answer": "subtle suggest or imply",
+      "created_at": "2025-12-21 19:51:48",
+      "enabled": 1
+    },
+    {
+      "id": 90,
+      "deck_id": 16,
+      "question": "invigorate",
+      "answer": "provide energy or vitality",
+      "created_at": "2025-12-21 19:51:48",
+      "enabled": 1
+    },
+    {
+      "id": 91,
+      "deck_id": 16,
+      "question": "obsolete",
+      "answer": "no longer useful",
+      "created_at": "2025-12-21 19:51:48",
+      "enabled": 1
+    },
+    {
+      "id": 92,
+      "deck_id": 16,
+      "question": "paradigmatic",
+      "answer": "representing the standard example",
+      "created_at": "2025-12-21 19:51:48",
+      "enabled": 1
+    },
+    {
+      "id": 93,
+      "deck_id": 16,
+      "question": "pedantic",
+      "answer": "overly concerned with minor details",
+      "created_at": "2025-12-21 19:51:48",
+      "enabled": 1
+    },
+    {
+      "id": 94,
+      "deck_id": 16,
+      "question": "placid",
+      "answer": "calm; free from activity",
+      "created_at": "2025-12-21 19:51:48",
+      "enabled": 1
+    },
+    {
+      "id": 95,
+      "deck_id": 16,
+      "question": "polemical",
+      "answer": "giving a strong, controversial opinion",
+      "created_at": "2025-12-21 19:51:48",
+      "enabled": 1
+    },
+    {
+      "id": 96,
+      "deck_id": 16,
+      "question": "precipitate",
+      "answer": "cause to happen; done quickly or suddenly",
+      "created_at": "2025-12-21 19:51:48",
+      "enabled": 1
+    },
+    {
+      "id": 97,
+      "deck_id": 16,
+      "question": "profundity",
+      "answer": "great wisdom or intelligence",
+      "created_at": "2025-12-21 19:51:48",
+      "enabled": 1
+    },
+    {
+      "id": 98,
+      "deck_id": 16,
+      "question": "prophetic",
+      "answer": "able to correctly predict the future",
+      "created_at": "2025-12-21 19:51:48",
+      "enabled": 1
+    },
+    {
+      "id": 99,
+      "deck_id": 16,
+      "question": "punctilious",
+      "answer": "highly concerned with details or manners",
+      "created_at": "2025-12-21 19:51:48",
+      "enabled": 1
+    },
+    {
+      "id": 100,
+      "deck_id": 16,
+      "question": "recondite",
+      "answer": "obscure and difficult to understand",
+      "created_at": "2025-12-21 19:51:48",
+      "enabled": 1
+    },
+    {
+      "id": 101,
+      "deck_id": 16,
+      "question": "scrupulous",
+      "answer": "careful with details; possessing moral integrity",
+      "created_at": "2025-12-21 19:51:48",
+      "enabled": 1
+    },
+    {
+      "id": 102,
+      "deck_id": 16,
+      "question": "tranquil",
+      "answer": "peaceful",
+      "created_at": "2025-12-21 19:51:48",
+      "enabled": 1
+    },
+    {
+      "id": 103,
+      "deck_id": 16,
+      "question": "vacillate",
+      "answer": "go back and forth with one's view",
+      "created_at": "2025-12-21 19:51:48",
+      "enabled": 1
+    },
+    {
+      "id": 104,
+      "deck_id": 17,
+      "question": "aloof",
+      "answer": "not warm or friendly; impersonal",
+      "created_at": "2025-12-21 20:02:58",
+      "enabled": 1
+    },
+    {
+      "id": 105,
+      "deck_id": 17,
+      "question": "clangor",
+      "answer": "a disturbingly loud noise",
+      "created_at": "2025-12-21 20:02:58",
+      "enabled": 1
+    },
+    {
+      "id": 106,
+      "deck_id": 17,
+      "question": "discernible",
+      "answer": "able to be recognized or understood",
+      "created_at": "2025-12-21 20:02:58",
+      "enabled": 1
+    },
+    {
+      "id": 107,
+      "deck_id": 17,
+      "question": "enigmatic",
+      "answer": "hard to understand",
+      "created_at": "2025-12-21 20:02:58",
+      "enabled": 1
+    },
+    {
+      "id": 108,
+      "deck_id": 17,
+      "question": "estranged",
+      "answer": "emotionally distanced from someone",
+      "created_at": "2025-12-21 20:02:58",
+      "enabled": 1
+    },
+    {
+      "id": 109,
+      "deck_id": 17,
+      "question": "fanciful",
+      "answer": "highly imaginative; unrealistic",
+      "created_at": "2025-12-21 20:02:58",
+      "enabled": 1
+    },
+    {
+      "id": 110,
+      "deck_id": 17,
+      "question": "frivolous",
+      "answer": "lacking in seriousness or importance; silly",
+      "created_at": "2025-12-21 20:02:58",
+      "enabled": 1
+    },
+    {
+      "id": 111,
+      "deck_id": 17,
+      "question": "heterogeneous",
+      "answer": "composed of varying, diverse elements",
+      "created_at": "2025-12-21 20:02:58",
+      "enabled": 1
+    },
+    {
+      "id": 112,
+      "deck_id": 17,
+      "question": "imperious",
+      "answer": "having an arrogant or domineering manner",
+      "created_at": "2025-12-21 20:02:58",
+      "enabled": 1
+    },
+    {
+      "id": 113,
+      "deck_id": 17,
+      "question": "impertinent",
+      "answer": "disrespectful; irrelevant",
+      "created_at": "2025-12-21 20:02:58",
+      "enabled": 1
+    },
+    {
+      "id": 114,
+      "deck_id": 17,
+      "question": "invasive",
+      "answer": "infringing on other's privacy; spreading rapidly and causing harm",
+      "created_at": "2025-12-21 20:02:58",
+      "enabled": 1
+    },
+    {
+      "id": 115,
+      "deck_id": 17,
+      "question": "irresolute",
+      "answer": "uncertain or lacking determination",
+      "created_at": "2025-12-21 20:02:58",
+      "enabled": 1
+    },
+    {
+      "id": 116,
+      "deck_id": 17,
+      "question": "laudable",
+      "answer": "worthy of admiration or praise",
+      "created_at": "2025-12-21 20:02:58",
+      "enabled": 1
+    },
+    {
+      "id": 117,
+      "deck_id": 17,
+      "question": "lax",
+      "answer": "casual",
+      "created_at": "2025-12-21 20:02:58",
+      "enabled": 1
+    },
+    {
+      "id": 118,
+      "deck_id": 17,
+      "question": "panache",
+      "answer": "stylish and confident manner",
+      "created_at": "2025-12-21 20:02:58",
+      "enabled": 1
+    },
+    {
+      "id": 119,
+      "deck_id": 17,
+      "question": "plodding",
+      "answer": "moving slowly or laboriously",
+      "created_at": "2025-12-21 20:02:58",
+      "enabled": 1
+    },
+    {
+      "id": 120,
+      "deck_id": 17,
+      "question": "prosaic",
+      "answer": "straightforward; unoriginal",
+      "created_at": "2025-12-21 20:02:58",
+      "enabled": 1
+    },
+    {
+      "id": 121,
+      "deck_id": 17,
+      "question": "remedial",
+      "answer": "serving to correct or cure something",
+      "created_at": "2025-12-21 20:02:58",
+      "enabled": 1
+    },
+    {
+      "id": 122,
+      "deck_id": 17,
+      "question": "restive",
+      "answer": "demonstrating difficulty in staying still",
+      "created_at": "2025-12-21 20:02:58",
+      "enabled": 1
+    },
+    {
+      "id": 123,
+      "deck_id": 17,
+      "question": "sporadic",
+      "answer": "happening occasionally and irregularly",
+      "created_at": "2025-12-21 20:02:58",
+      "enabled": 1
+    },
+    {
+      "id": 124,
+      "deck_id": 17,
+      "question": "stigmatize",
+      "answer": "label or mark as disgraceful",
+      "created_at": "2025-12-21 20:02:58",
+      "enabled": 1
+    },
+    {
+      "id": 125,
+      "deck_id": 17,
+      "question": "undermine",
+      "answer": "weaken or sabotage",
+      "created_at": "2025-12-21 20:02:58",
+      "enabled": 1
+    },
+    {
+      "id": 126,
+      "deck_id": 17,
+      "question": "utterly",
+      "answer": "completely and without exception",
+      "created_at": "2025-12-21 20:02:58",
+      "enabled": 1
+    },
+    {
+      "id": 127,
+      "deck_id": 17,
+      "question": "weary",
+      "answer": "feeling tired or exhausted",
+      "created_at": "2025-12-21 20:02:58",
+      "enabled": 1
+    },
+    {
+      "id": 128,
+      "deck_id": 17,
+      "question": "zealous",
+      "answer": "intensely passionate",
+      "created_at": "2025-12-21 20:02:58",
+      "enabled": 1
+    },
+    {
+      "id": 129,
+      "deck_id": 18,
+      "question": "abound",
+      "answer": "be present in large quantities",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 130,
+      "deck_id": 18,
+      "question": "amorphous",
+      "answer": "lacking structure; unclear",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 131,
+      "deck_id": 18,
+      "question": "austere",
+      "answer": "strict and stern in character; lacking luxury",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 132,
+      "deck_id": 18,
+      "question": "belie",
+      "answer": "give a false impression/mask",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 133,
+      "deck_id": 18,
+      "question": "capricious",
+      "answer": "having varying moods; fickle",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 134,
+      "deck_id": 18,
+      "question": "congenial",
+      "answer": "likable and friendly due to shared interests",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 135,
+      "deck_id": 18,
+      "question": "conspicuous",
+      "answer": "easily noticed",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 136,
+      "deck_id": 18,
+      "question": "cursory",
+      "answer": "lacking effort; without care",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 137,
+      "deck_id": 18,
+      "question": "daunting",
+      "answer": "scary of frightening",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 138,
+      "deck_id": 18,
+      "question": "deify",
+      "answer": "look up to someone as a god",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 139,
+      "deck_id": 18,
+      "question": "disseminate",
+      "answer": "distribute or circulate broadly",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 140,
+      "deck_id": 18,
+      "question": "flout",
+      "answer": "break a rule without guilt",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 141,
+      "deck_id": 18,
+      "question": "humdrum",
+      "answer": "boring",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 142,
+      "deck_id": 18,
+      "question": "loquacious",
+      "answer": "likely to talk a lot",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 143,
+      "deck_id": 18,
+      "question": "misanthropic",
+      "answer": "having a distaste for humans and society",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 144,
+      "deck_id": 18,
+      "question": "misnomer",
+      "answer": "a misleading or inaccurate name",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 145,
+      "deck_id": 18,
+      "question": "obsequious",
+      "answer": "excessively submissive to authority",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 146,
+      "deck_id": 18,
+      "question": "placate",
+      "answer": "decrease someone's anger or other negative emotion",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 147,
+      "deck_id": 18,
+      "question": "proclivity",
+      "answer": "a fondness or liking for something",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 148,
+      "deck_id": 18,
+      "question": "quixotic",
+      "answer": "excessively visionary",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 149,
+      "deck_id": 18,
+      "question": "spendthrift",
+      "answer": "someone who spends money recklessly",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 150,
+      "deck_id": 18,
+      "question": "taciturn",
+      "answer": "of few words, speaking little",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 151,
+      "deck_id": 18,
+      "question": "adulterate",
+      "answer": "damage the quality of; corrupt",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 152,
+      "deck_id": 18,
+      "question": "advocate",
+      "answer": "support; be in favor of; someone who supports a cause",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 153,
+      "deck_id": 18,
+      "question": "aggrandize",
+      "answer": "enhance one's power or standing",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 154,
+      "deck_id": 18,
+      "question": "alacrity",
+      "answer": "eagerness to do something",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 155,
+      "deck_id": 18,
+      "question": "ambivalent",
+      "answer": "having conflicting emotions",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 156,
+      "deck_id": 18,
+      "question": "ameliorate",
+      "answer": "improve a bad feeling or bad situation",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 157,
+      "deck_id": 18,
+      "question": "amenable",
+      "answer": "receptive to change",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 158,
+      "deck_id": 18,
+      "question": "anachronistic",
+      "answer": "of the wrong time or era",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 159,
+      "deck_id": 18,
+      "question": "audacious",
+      "answer": "bold; unafraid of risks; rude",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 160,
+      "deck_id": 18,
+      "question": "brazen",
+      "answer": "shameless and excessively forward",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 161,
+      "deck_id": 18,
+      "question": "candid",
+      "answer": "honest; without deception",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 162,
+      "deck_id": 18,
+      "question": "castigate",
+      "answer": "scold someone harshly",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 163,
+      "deck_id": 18,
+      "question": "caustic",
+      "answer": "hostile and bitter; corrosive; acidic",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 164,
+      "deck_id": 18,
+      "question": "construe",
+      "answer": "understand something subjectively",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 165,
+      "deck_id": 18,
+      "question": "contrite",
+      "answer": "feeling regretful or guilty",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 166,
+      "deck_id": 18,
+      "question": "convoluted",
+      "answer": "difficult to understand",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 167,
+      "deck_id": 18,
+      "question": "covet",
+      "answer": "strongly desire",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 168,
+      "deck_id": 18,
+      "question": "craven",
+      "answer": "lacking bravery",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 169,
+      "deck_id": 18,
+      "question": "decorum",
+      "answer": "politeness",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 170,
+      "deck_id": 18,
+      "question": "deft",
+      "answer": "highly proficient; skilled",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 171,
+      "deck_id": 18,
+      "question": "demur",
+      "answer": "hesitate or object",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 172,
+      "deck_id": 18,
+      "question": "derivative",
+      "answer": "based on someone else's work",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 173,
+      "deck_id": 18,
+      "question": "dessicate",
+      "answer": "dry out",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 174,
+      "deck_id": 18,
+      "question": "diatribe",
+      "answer": "an angry rant",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 175,
+      "deck_id": 18,
+      "question": "incredulous",
+      "answer": "doubtful and disbelieving",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 176,
+      "deck_id": 18,
+      "question": "ingenuous",
+      "answer": "naive and lacking experience",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 177,
+      "deck_id": 18,
+      "question": "abate",
+      "answer": "decrease in intensity",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 178,
+      "deck_id": 18,
+      "question": "abjure",
+      "answer": "strongly reject",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 179,
+      "deck_id": 18,
+      "question": "artless",
+      "answer": "plain and simple; lacking skill",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 180,
+      "deck_id": 18,
+      "question": "ascetic",
+      "answer": "very strict and lacking luxury",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 181,
+      "deck_id": 18,
+      "question": "assuage",
+      "answer": "decrease a negative feeling",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 182,
+      "deck_id": 18,
+      "question": "bucolic",
+      "answer": "associated with rural life",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 183,
+      "deck_id": 18,
+      "question": "burgeon",
+      "answer": "quickly increase or grow",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 184,
+      "deck_id": 18,
+      "question": "cacophonous",
+      "answer": "extremely noisy",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 185,
+      "deck_id": 18,
+      "question": "canonize",
+      "answer": "treat like a god",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 186,
+      "deck_id": 18,
+      "question": "censure",
+      "answer": "strongly criticize or disapprove",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 187,
+      "deck_id": 18,
+      "question": "chicanery",
+      "answer": "using deception to attain a goal",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 188,
+      "deck_id": 18,
+      "question": "coalesce",
+      "answer": "bring elements together",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 189,
+      "deck_id": 18,
+      "question": "cogent",
+      "answer": "persuasive and clear; compelling",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 190,
+      "deck_id": 18,
+      "question": "compelling",
+      "answer": "persuasive and clear",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 191,
+      "deck_id": 18,
+      "question": "contend",
+      "answer": "argue a certain point of view; compete",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 192,
+      "deck_id": 18,
+      "question": "copious",
+      "answer": "existing in great supply",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 193,
+      "deck_id": 18,
+      "question": "deference",
+      "answer": "high regard and respect; esteem",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 194,
+      "deck_id": 18,
+      "question": "desultory",
+      "answer": "unplanned; without enthusiasm",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 195,
+      "deck_id": 18,
+      "question": "diffident",
+      "answer": "reserved or shy",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 196,
+      "deck_id": 18,
+      "question": "dilatory",
+      "answer": "slow and unhurried",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 197,
+      "deck_id": 18,
+      "question": "equivocate",
+      "answer": "avoid taking a stance",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 198,
+      "deck_id": 18,
+      "question": "polarize",
+      "answer": "separate into two opposing groups",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 199,
+      "deck_id": 18,
+      "question": "prodigal",
+      "answer": "carelessly wasteful; extravagant",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 200,
+      "deck_id": 18,
+      "question": "verbose",
+      "answer": "excessively talkative",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 201,
+      "deck_id": 18,
+      "question": "corroborate",
+      "answer": "lend support to",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 202,
+      "deck_id": 18,
+      "question": "disparate",
+      "answer": "different or contrasting",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 203,
+      "deck_id": 18,
+      "question": "emulate",
+      "answer": "imitate",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 204,
+      "deck_id": 18,
+      "question": "enervate",
+      "answer": "sap the energy out of someone",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 205,
+      "deck_id": 18,
+      "question": "fervid",
+      "answer": "excessively energetic or eager",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 206,
+      "deck_id": 18,
+      "question": "garrulous",
+      "answer": "tending to talk to much",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 207,
+      "deck_id": 18,
+      "question": "incendiary",
+      "answer": "provocative",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 208,
+      "deck_id": 18,
+      "question": "inimical",
+      "answer": "damaging; hostile in manner or tone",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 209,
+      "deck_id": 18,
+      "question": "intimate",
+      "answer": "subtle suggest or imply",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 210,
+      "deck_id": 18,
+      "question": "invigorate",
+      "answer": "provide energy or vitality",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 211,
+      "deck_id": 18,
+      "question": "obsolete",
+      "answer": "no longer useful",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 212,
+      "deck_id": 18,
+      "question": "paradigmatic",
+      "answer": "representing the standard example",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 213,
+      "deck_id": 18,
+      "question": "pedantic",
+      "answer": "overly concerned with minor details",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 214,
+      "deck_id": 18,
+      "question": "placid",
+      "answer": "calm; free from activity",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 215,
+      "deck_id": 18,
+      "question": "polemical",
+      "answer": "giving a strong, controversial opinion",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 216,
+      "deck_id": 18,
+      "question": "precipitate",
+      "answer": "cause to happen; done quickly or suddenly",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 217,
+      "deck_id": 18,
+      "question": "profundity",
+      "answer": "great wisdom or intelligence",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 218,
+      "deck_id": 18,
+      "question": "prophetic",
+      "answer": "able to correctly predict the future",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 219,
+      "deck_id": 18,
+      "question": "punctilious",
+      "answer": "highly concerned with details or manners",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 220,
+      "deck_id": 18,
+      "question": "recondite",
+      "answer": "obscure and difficult to understand",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 221,
+      "deck_id": 18,
+      "question": "scrupulous",
+      "answer": "careful with details; possessing moral integrity",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 222,
+      "deck_id": 18,
+      "question": "tranquil",
+      "answer": "peaceful",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 223,
+      "deck_id": 18,
+      "question": "vacillate",
+      "answer": "go back and forth with one's view",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 224,
+      "deck_id": 18,
+      "question": "aloof",
+      "answer": "not warm or friendly; impersonal",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 225,
+      "deck_id": 18,
+      "question": "clangor",
+      "answer": "a disturbingly loud noise",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 226,
+      "deck_id": 18,
+      "question": "discernible",
+      "answer": "able to be recognized or understood",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 227,
+      "deck_id": 18,
+      "question": "enigmatic",
+      "answer": "hard to understand",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 228,
+      "deck_id": 18,
+      "question": "estranged",
+      "answer": "emotionally distanced from someone",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 229,
+      "deck_id": 18,
+      "question": "fanciful",
+      "answer": "highly imaginative; unrealistic",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 230,
+      "deck_id": 18,
+      "question": "frivolous",
+      "answer": "lacking in seriousness or importance; silly",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 231,
+      "deck_id": 18,
+      "question": "heterogeneous",
+      "answer": "composed of varying, diverse elements",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 232,
+      "deck_id": 18,
+      "question": "imperious",
+      "answer": "having an arrogant or domineering manner",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 233,
+      "deck_id": 18,
+      "question": "impertinent",
+      "answer": "disrespectful; irrelevant",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 234,
+      "deck_id": 18,
+      "question": "invasive",
+      "answer": "infringing on other's privacy; spreading rapidly and causing harm",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 235,
+      "deck_id": 18,
+      "question": "irresolute",
+      "answer": "uncertain or lacking determination",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 236,
+      "deck_id": 18,
+      "question": "laudable",
+      "answer": "worthy of admiration or praise",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 237,
+      "deck_id": 18,
+      "question": "lax",
+      "answer": "casual",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 238,
+      "deck_id": 18,
+      "question": "panache",
+      "answer": "stylish and confident manner",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 239,
+      "deck_id": 18,
+      "question": "plodding",
+      "answer": "moving slowly or laboriously",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 240,
+      "deck_id": 18,
+      "question": "prosaic",
+      "answer": "straightforward; unoriginal",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 241,
+      "deck_id": 18,
+      "question": "remedial",
+      "answer": "serving to correct or cure something",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 242,
+      "deck_id": 18,
+      "question": "restive",
+      "answer": "demonstrating difficulty in staying still",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 243,
+      "deck_id": 18,
+      "question": "sporadic",
+      "answer": "happening occasionally and irregularly",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 244,
+      "deck_id": 18,
+      "question": "stigmatize",
+      "answer": "label or mark as disgraceful",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 245,
+      "deck_id": 18,
+      "question": "undermine",
+      "answer": "weaken or sabotage",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 246,
+      "deck_id": 18,
+      "question": "utterly",
+      "answer": "completely and without exception",
+      "created_at": "2025-12-21 22:39:25",
+      "enabled": 1
+    },
+    {
+      "id": 247,
+      "deck_id": 18,
+      "question": "weary",
+      "answer": "feeling tired or exhausted",
+      "created_at": "2025-12-21 22:39:26",
+      "enabled": 1
+    },
+    {
+      "id": 248,
+      "deck_id": 18,
+      "question": "zealous",
+      "answer": "intensely passionate",
+      "created_at": "2025-12-21 22:39:26",
+      "enabled": 1
+    },
+    {
+      "id": 249,
+      "deck_id": 20,
+      "question": "admonish",
+      "answer": "scold seriously; give urgent advice",
+      "created_at": "2025-12-22 16:42:10",
+      "enabled": 0
+    },
+    {
+      "id": 250,
+      "deck_id": 20,
+      "question": "affectation",
+      "answer": "a pretense or show meant to impress others",
+      "created_at": "2025-12-22 16:42:10",
+      "enabled": 1
+    },
+    {
+      "id": 251,
+      "deck_id": 20,
+      "question": "alleviate",
+      "answer": "lessen the intensity or severity of something negative",
+      "created_at": "2025-12-22 16:42:10",
+      "enabled": 0
+    },
+    {
+      "id": 252,
+      "deck_id": 20,
+      "question": "analogous",
+      "answer": "comparable or similar to",
+      "created_at": "2025-12-22 16:42:10",
+      "enabled": 0
+    },
+    {
+      "id": 253,
+      "deck_id": 20,
+      "question": "bolster",
+      "answer": "lend support or boost",
+      "created_at": "2025-12-22 16:42:10",
+      "enabled": 0
+    },
+    {
+      "id": 254,
+      "deck_id": 20,
+      "question": "chauvinistic",
+      "answer": "excessively patriotic or biased in favor of a group",
+      "created_at": "2025-12-22 16:42:10",
+      "enabled": 0
+    },
+    {
+      "id": 255,
+      "deck_id": 20,
+      "question": "connoisseur",
+      "answer": "a discerning expert in matters of taste",
+      "created_at": "2025-12-22 16:42:10",
+      "enabled": 0
+    },
+    {
+      "id": 256,
+      "deck_id": 20,
+      "question": "dissemble",
+      "answer": "hide or misrepresent one's true feelings or beliefs",
+      "created_at": "2025-12-22 16:42:10",
+      "enabled": 1
+    },
+    {
+      "id": 257,
+      "deck_id": 20,
+      "question": "dogged",
+      "answer": "demonstrating tenacity and persistence",
+      "created_at": "2025-12-22 16:42:10",
+      "enabled": 0
+    },
+    {
+      "id": 258,
+      "deck_id": 20,
+      "question": "dupe",
+      "answer": "trick or fool someone",
+      "created_at": "2025-12-22 16:42:10",
+      "enabled": 1
+    },
+    {
+      "id": 259,
+      "deck_id": 20,
+      "question": "empirical",
+      "answer": "based on observation or experience",
+      "created_at": "2025-12-22 16:42:10",
+      "enabled": 0
+    },
+    {
+      "id": 260,
+      "deck_id": 20,
+      "question": "engender",
+      "answer": "produce or stimulate the development of something",
+      "created_at": "2025-12-22 16:42:10",
+      "enabled": 1
+    },
+    {
+      "id": 261,
+      "deck_id": 20,
+      "question": "entitled",
+      "answer": "assuming oneself to be deserving of special rights",
+      "created_at": "2025-12-22 16:42:10",
+      "enabled": 0
+    },
+    {
+      "id": 262,
+      "deck_id": 20,
+      "question": "pertinacious",
+      "answer": "stubbornly holding onto a belief or course of action",
+      "created_at": "2025-12-22 16:42:10",
+      "enabled": 1
+    },
+    {
+      "id": 263,
+      "deck_id": 20,
+      "question": "presumptuous",
+      "answer": "overstepping boundaries",
+      "created_at": "2025-12-22 16:42:10",
+      "enabled": 1
+    },
+    {
+      "id": 264,
+      "deck_id": 20,
+      "question": "probity",
+      "answer": "having strong ethical standards",
+      "created_at": "2025-12-22 16:42:10",
+      "enabled": 0
+    },
+    {
+      "id": 265,
+      "deck_id": 20,
+      "question": "proliferate",
+      "answer": "rapidly increase or multiply in number",
+      "created_at": "2025-12-22 16:42:10",
+      "enabled": 1
+    },
+    {
+      "id": 266,
+      "deck_id": 20,
+      "question": "specious",
+      "answer": "seemingly reasonable but actually wrong",
+      "created_at": "2025-12-22 16:42:10",
+      "enabled": 1
+    },
+    {
+      "id": 267,
+      "deck_id": 20,
+      "question": "spurious",
+      "answer": "not genuine",
+      "created_at": "2025-12-22 16:42:10",
+      "enabled": 0
+    },
+    {
+      "id": 268,
+      "deck_id": 20,
+      "question": "subvert",
+      "answer": "undermine or weaken, typically an authority",
+      "created_at": "2025-12-22 16:42:10",
+      "enabled": 0
+    },
+    {
+      "id": 269,
+      "deck_id": 20,
+      "question": "timorous",
+      "answer": "displaying nervousness; lacking confidence",
+      "created_at": "2025-12-22 16:42:10",
+      "enabled": 0
+    },
+    {
+      "id": 270,
+      "deck_id": 20,
+      "question": "tortuous",
+      "answer": "overly complicated",
+      "created_at": "2025-12-22 16:42:10",
+      "enabled": 0
+    },
+    {
+      "id": 271,
+      "deck_id": 20,
+      "question": "tractable",
+      "answer": "easily managed or controlled",
+      "created_at": "2025-12-22 16:42:10",
+      "enabled": 0
+    },
+    {
+      "id": 272,
+      "deck_id": 20,
+      "question": "transient",
+      "answer": "not lasting, enduring, permanent",
+      "created_at": "2025-12-22 16:42:10",
+      "enabled": 0
+    },
+    {
+      "id": 273,
+      "deck_id": 20,
+      "question": "ubiquitous",
+      "answer": "being everywhere at once",
+      "created_at": "2025-12-22 16:42:10",
+      "enabled": 0
+    },
+    {
+      "id": 274,
+      "deck_id": 20,
+      "question": "underscore",
+      "answer": "emphasize or show the importance of something",
+      "created_at": "2025-12-22 16:42:10",
+      "enabled": 0
+    },
+    {
+      "id": 275,
+      "deck_id": 20,
+      "question": "venal",
+      "answer": "open to bribery",
+      "created_at": "2025-12-22 16:42:10",
+      "enabled": 0
+    },
+    {
+      "id": 276,
+      "deck_id": 20,
+      "question": "venerate",
+      "answer": "regard with deep respect",
+      "created_at": "2025-12-22 16:42:10",
+      "enabled": 0
+    },
+    {
+      "id": 277,
+      "deck_id": 21,
+      "question": "appease",
+      "answer": "satisfy or calm down",
+      "created_at": "2025-12-22 16:50:49",
+      "enabled": 1
+    },
+    {
+      "id": 278,
+      "deck_id": 21,
+      "question": "clamorous",
+      "answer": "making a loud and insistent noise",
+      "created_at": "2025-12-22 16:50:49",
+      "enabled": 1
+    },
+    {
+      "id": 279,
+      "deck_id": 21,
+      "question": "dearth",
+      "answer": "lack of something in a particular area",
+      "created_at": "2025-12-22 16:50:49",
+      "enabled": 1
+    },
+    {
+      "id": 280,
+      "deck_id": 21,
+      "question": "indefatigable",
+      "answer": "excessively energetic or eager",
+      "created_at": "2025-12-22 16:50:49",
+      "enabled": 1
+    },
+    {
+      "id": 281,
+      "deck_id": 21,
+      "question": "insular",
+      "answer": "limited in outlook or experience",
+      "created_at": "2025-12-22 16:50:49",
+      "enabled": 1
+    },
+    {
+      "id": 282,
+      "deck_id": 21,
+      "question": "intransigent",
+      "answer": "refusing to compromise; stubborn",
+      "created_at": "2025-12-22 16:50:49",
+      "enabled": 1
+    },
+    {
+      "id": 283,
+      "deck_id": 21,
+      "question": "intrepid",
+      "answer": "resolutely fearless; brave",
+      "created_at": "2025-12-22 16:50:49",
+      "enabled": 1
+    },
+    {
+      "id": 284,
+      "deck_id": 21,
+      "question": "irreverent",
+      "answer": "lacking proper respect",
+      "created_at": "2025-12-22 16:50:49",
+      "enabled": 1
+    },
+    {
+      "id": 285,
+      "deck_id": 21,
+      "question": "loathe",
+      "answer": "dislike greatly, often with disgust",
+      "created_at": "2025-12-22 16:50:49",
+      "enabled": 1
+    },
+    {
+      "id": 286,
+      "deck_id": 21,
+      "question": "malign",
+      "answer": "evil and harmful",
+      "created_at": "2025-12-22 16:50:49",
+      "enabled": 1
+    },
+    {
+      "id": 287,
+      "deck_id": 21,
+      "question": "neophyte",
+      "answer": "amateur or novice in a field",
+      "created_at": "2025-12-22 16:50:49",
+      "enabled": 1
+    },
+    {
+      "id": 288,
+      "deck_id": 21,
+      "question": "plastic",
+      "answer": "capable of being molded; artificial",
+      "created_at": "2025-12-22 16:50:49",
+      "enabled": 1
+    },
+    {
+      "id": 289,
+      "deck_id": 21,
+      "question": "platitude",
+      "answer": "a trite or banal remark or statement",
+      "created_at": "2025-12-22 16:50:49",
+      "enabled": 1
+    },
+    {
+      "id": 290,
+      "deck_id": 21,
+      "question": "prescient",
+      "answer": "possessing foresight of upcoming events",
+      "created_at": "2025-12-22 16:50:49",
+      "enabled": 1
+    },
+    {
+      "id": 291,
+      "deck_id": 21,
+      "question": "pristine",
+      "answer": "in its original unspoiled state",
+      "created_at": "2025-12-22 16:50:49",
+      "enabled": 1
+    },
+    {
+      "id": 292,
+      "deck_id": 21,
+      "question": "reproach",
+      "answer": "express criticism towards",
+      "created_at": "2025-12-22 16:50:49",
+      "enabled": 1
+    },
+    {
+      "id": 293,
+      "deck_id": 21,
+      "question": "salubrious",
+      "answer": "promoting health, well-being; pleasant",
+      "created_at": "2025-12-22 16:50:49",
+      "enabled": 1
+    },
+    {
+      "id": 294,
+      "deck_id": 21,
+      "question": "sanction",
+      "answer": "authorize, permit; penalize, punish",
+      "created_at": "2025-12-22 16:50:49",
+      "enabled": 1
+    },
+    {
+      "id": 295,
+      "deck_id": 21,
+      "question": "sedulous",
+      "answer": "paying attention to details; diligent",
+      "created_at": "2025-12-22 16:50:49",
+      "enabled": 1
+    },
+    {
+      "id": 296,
+      "deck_id": 21,
+      "question": "soporific",
+      "answer": "causing sleep or lethargy",
+      "created_at": "2025-12-22 16:50:49",
+      "enabled": 1
+    },
+    {
+      "id": 297,
+      "deck_id": 21,
+      "question": "stern",
+      "answer": "hard, harsh, or severe",
+      "created_at": "2025-12-22 16:50:49",
+      "enabled": 1
+    },
+    {
+      "id": 298,
+      "deck_id": 21,
+      "question": "tendentious",
+      "answer": "promoting or expressing a controversial view",
+      "created_at": "2025-12-22 16:50:49",
+      "enabled": 1
+    },
+    {
+      "id": 299,
+      "deck_id": 22,
+      "question": "admonish",
+      "answer": "scold seriously; give urgent advice",
+      "created_at": "2025-12-22 16:51:14",
+      "enabled": 1
+    },
+    {
+      "id": 300,
+      "deck_id": 22,
+      "question": "affectation",
+      "answer": "a pretense or show meant to impress others",
+      "created_at": "2025-12-22 16:51:14",
+      "enabled": 1
+    },
+    {
+      "id": 301,
+      "deck_id": 22,
+      "question": "alleviate",
+      "answer": "lessen the intensity or severity of something negative",
+      "created_at": "2025-12-22 16:51:14",
+      "enabled": 1
+    },
+    {
+      "id": 302,
+      "deck_id": 22,
+      "question": "analogous",
+      "answer": "comparable or similar to",
+      "created_at": "2025-12-22 16:51:14",
+      "enabled": 1
+    },
+    {
+      "id": 303,
+      "deck_id": 22,
+      "question": "bolster",
+      "answer": "lend support or boost",
+      "created_at": "2025-12-22 16:51:14",
+      "enabled": 1
+    },
+    {
+      "id": 304,
+      "deck_id": 22,
+      "question": "chauvinistic",
+      "answer": "excessively patriotic or biased in favor of a group",
+      "created_at": "2025-12-22 16:51:14",
+      "enabled": 1
+    },
+    {
+      "id": 305,
+      "deck_id": 22,
+      "question": "connoisseur",
+      "answer": "a discerning expert in matters of taste",
+      "created_at": "2025-12-22 16:51:14",
+      "enabled": 1
+    },
+    {
+      "id": 306,
+      "deck_id": 22,
+      "question": "dissemble",
+      "answer": "hide or misrepresent one's true feelings or beliefs",
+      "created_at": "2025-12-22 16:51:14",
+      "enabled": 1
+    },
+    {
+      "id": 307,
+      "deck_id": 22,
+      "question": "dogged",
+      "answer": "demonstrating tenacity and persistence",
+      "created_at": "2025-12-22 16:51:14",
+      "enabled": 1
+    },
+    {
+      "id": 308,
+      "deck_id": 22,
+      "question": "dupe",
+      "answer": "trick or fool someone",
+      "created_at": "2025-12-22 16:51:14",
+      "enabled": 1
+    },
+    {
+      "id": 309,
+      "deck_id": 22,
+      "question": "empirical",
+      "answer": "based on observation or experience",
+      "created_at": "2025-12-22 16:51:14",
+      "enabled": 1
+    },
+    {
+      "id": 310,
+      "deck_id": 22,
+      "question": "engender",
+      "answer": "produce or stimulate the development of something",
+      "created_at": "2025-12-22 16:51:14",
+      "enabled": 1
+    },
+    {
+      "id": 311,
+      "deck_id": 22,
+      "question": "entitled",
+      "answer": "assuming oneself to be deserving of special rights",
+      "created_at": "2025-12-22 16:51:14",
+      "enabled": 1
+    },
+    {
+      "id": 312,
+      "deck_id": 22,
+      "question": "pertinacious",
+      "answer": "stubbornly holding onto a belief or course of action",
+      "created_at": "2025-12-22 16:51:14",
+      "enabled": 1
+    },
+    {
+      "id": 313,
+      "deck_id": 22,
+      "question": "presumptuous",
+      "answer": "overstepping boundaries",
+      "created_at": "2025-12-22 16:51:14",
+      "enabled": 1
+    },
+    {
+      "id": 314,
+      "deck_id": 22,
+      "question": "probity",
+      "answer": "having strong ethical standards",
+      "created_at": "2025-12-22 16:51:14",
+      "enabled": 1
+    },
+    {
+      "id": 315,
+      "deck_id": 22,
+      "question": "proliferate",
+      "answer": "rapidly increase or multiply in number",
+      "created_at": "2025-12-22 16:51:14",
+      "enabled": 1
+    },
+    {
+      "id": 316,
+      "deck_id": 22,
+      "question": "specious",
+      "answer": "seemingly reasonable but actually wrong",
+      "created_at": "2025-12-22 16:51:14",
+      "enabled": 1
+    },
+    {
+      "id": 317,
+      "deck_id": 22,
+      "question": "spurious",
+      "answer": "not genuine",
+      "created_at": "2025-12-22 16:51:14",
+      "enabled": 1
+    },
+    {
+      "id": 318,
+      "deck_id": 22,
+      "question": "subvert",
+      "answer": "undermine or weaken, typically an authority",
+      "created_at": "2025-12-22 16:51:14",
+      "enabled": 1
+    },
+    {
+      "id": 319,
+      "deck_id": 22,
+      "question": "timorous",
+      "answer": "displaying nervousness; lacking confidence",
+      "created_at": "2025-12-22 16:51:14",
+      "enabled": 1
+    },
+    {
+      "id": 320,
+      "deck_id": 22,
+      "question": "tortuous",
+      "answer": "overly complicated",
+      "created_at": "2025-12-22 16:51:14",
+      "enabled": 1
+    },
+    {
+      "id": 321,
+      "deck_id": 22,
+      "question": "tractable",
+      "answer": "easily managed or controlled",
+      "created_at": "2025-12-22 16:51:14",
+      "enabled": 1
+    },
+    {
+      "id": 322,
+      "deck_id": 22,
+      "question": "transient",
+      "answer": "not lasting, enduring, permanent",
+      "created_at": "2025-12-22 16:51:14",
+      "enabled": 1
+    },
+    {
+      "id": 323,
+      "deck_id": 22,
+      "question": "ubiquitous",
+      "answer": "being everywhere at once",
+      "created_at": "2025-12-22 16:51:14",
+      "enabled": 1
+    },
+    {
+      "id": 324,
+      "deck_id": 22,
+      "question": "underscore",
+      "answer": "emphasize or show the importance of something",
+      "created_at": "2025-12-22 16:51:14",
+      "enabled": 1
+    },
+    {
+      "id": 325,
+      "deck_id": 22,
+      "question": "venal",
+      "answer": "open to bribery",
+      "created_at": "2025-12-22 16:51:14",
+      "enabled": 1
+    },
+    {
+      "id": 326,
+      "deck_id": 22,
+      "question": "venerate",
+      "answer": "regard with deep respect",
+      "created_at": "2025-12-22 16:51:14",
+      "enabled": 1
+    },
+    {
+      "id": 327,
+      "deck_id": 22,
+      "question": "appease",
+      "answer": "satisfy or calm down",
+      "created_at": "2025-12-22 16:51:14",
+      "enabled": 1
+    },
+    {
+      "id": 328,
+      "deck_id": 22,
+      "question": "clamorous",
+      "answer": "making a loud and insistent noise",
+      "created_at": "2025-12-22 16:51:14",
+      "enabled": 1
+    },
+    {
+      "id": 329,
+      "deck_id": 22,
+      "question": "dearth",
+      "answer": "lack of something in a particular area",
+      "created_at": "2025-12-22 16:51:14",
+      "enabled": 1
+    },
+    {
+      "id": 330,
+      "deck_id": 22,
+      "question": "indefatigable",
+      "answer": "excessively energetic or eager",
+      "created_at": "2025-12-22 16:51:14",
+      "enabled": 1
+    },
+    {
+      "id": 331,
+      "deck_id": 22,
+      "question": "insular",
+      "answer": "limited in outlook or experience",
+      "created_at": "2025-12-22 16:51:14",
+      "enabled": 1
+    },
+    {
+      "id": 332,
+      "deck_id": 22,
+      "question": "intransigent",
+      "answer": "refusing to compromise; stubborn",
+      "created_at": "2025-12-22 16:51:14",
+      "enabled": 1
+    },
+    {
+      "id": 333,
+      "deck_id": 22,
+      "question": "intrepid",
+      "answer": "resolutely fearless; brave",
+      "created_at": "2025-12-22 16:51:14",
+      "enabled": 1
+    },
+    {
+      "id": 334,
+      "deck_id": 22,
+      "question": "irreverent",
+      "answer": "lacking proper respect",
+      "created_at": "2025-12-22 16:51:14",
+      "enabled": 1
+    },
+    {
+      "id": 335,
+      "deck_id": 22,
+      "question": "loathe",
+      "answer": "dislike greatly, often with disgust",
+      "created_at": "2025-12-22 16:51:14",
+      "enabled": 1
+    },
+    {
+      "id": 336,
+      "deck_id": 22,
+      "question": "malign",
+      "answer": "evil and harmful",
+      "created_at": "2025-12-22 16:51:14",
+      "enabled": 1
+    },
+    {
+      "id": 337,
+      "deck_id": 22,
+      "question": "neophyte",
+      "answer": "amateur or novice in a field",
+      "created_at": "2025-12-22 16:51:14",
+      "enabled": 1
+    },
+    {
+      "id": 338,
+      "deck_id": 22,
+      "question": "plastic",
+      "answer": "capable of being molded; artificial",
+      "created_at": "2025-12-22 16:51:14",
+      "enabled": 1
+    },
+    {
+      "id": 339,
+      "deck_id": 22,
+      "question": "platitude",
+      "answer": "a trite or banal remark or statement",
+      "created_at": "2025-12-22 16:51:14",
+      "enabled": 1
+    },
+    {
+      "id": 340,
+      "deck_id": 22,
+      "question": "prescient",
+      "answer": "possessing foresight of upcoming events",
+      "created_at": "2025-12-22 16:51:14",
+      "enabled": 1
+    },
+    {
+      "id": 341,
+      "deck_id": 22,
+      "question": "pristine",
+      "answer": "in its original unspoiled state",
+      "created_at": "2025-12-22 16:51:14",
+      "enabled": 1
+    },
+    {
+      "id": 342,
+      "deck_id": 22,
+      "question": "reproach",
+      "answer": "express criticism towards",
+      "created_at": "2025-12-22 16:51:14",
+      "enabled": 1
+    },
+    {
+      "id": 343,
+      "deck_id": 22,
+      "question": "salubrious",
+      "answer": "promoting health, well-being; pleasant",
+      "created_at": "2025-12-22 16:51:14",
+      "enabled": 1
+    },
+    {
+      "id": 344,
+      "deck_id": 22,
+      "question": "sanction",
+      "answer": "authorize, permit; penalize, punish",
+      "created_at": "2025-12-22 16:51:14",
+      "enabled": 1
+    },
+    {
+      "id": 345,
+      "deck_id": 22,
+      "question": "sedulous",
+      "answer": "paying attention to details; diligent",
+      "created_at": "2025-12-22 16:51:14",
+      "enabled": 1
+    },
+    {
+      "id": 346,
+      "deck_id": 22,
+      "question": "soporific",
+      "answer": "causing sleep or lethargy",
+      "created_at": "2025-12-22 16:51:14",
+      "enabled": 1
+    },
+    {
+      "id": 347,
+      "deck_id": 22,
+      "question": "stern",
+      "answer": "hard, harsh, or severe",
+      "created_at": "2025-12-22 16:51:14",
+      "enabled": 1
+    },
+    {
+      "id": 348,
+      "deck_id": 22,
+      "question": "tendentious",
+      "answer": "promoting or expressing a controversial view",
+      "created_at": "2025-12-22 16:51:14",
+      "enabled": 1
+    },
+    {
+      "id": 349,
+      "deck_id": 24,
+      "question": "conjectural",
+      "answer": "pertaining to a guess or inference made with limited data",
+      "created_at": "2025-12-24 18:39:03",
+      "enabled": 1
+    },
+    {
+      "id": 350,
+      "deck_id": 24,
+      "question": "convivial",
+      "answer": "demonstrating a jovial nature or a fondness for festivities and companionship",
+      "created_at": "2025-12-24 18:39:03",
+      "enabled": 1
+    },
+    {
+      "id": 351,
+      "deck_id": 24,
+      "question": "decadent",
+      "answer": "marked by or indicative of a decline in moral values or cultural standards",
+      "created_at": "2025-12-24 18:39:03",
+      "enabled": 1
+    },
+    {
+      "id": 352,
+      "deck_id": 24,
+      "question": "egregious",
+      "answer": "remarkably bad or shocking",
+      "created_at": "2025-12-24 18:39:03",
+      "enabled": 1
+    },
+    {
+      "id": 353,
+      "deck_id": 24,
+      "question": "evanescent",
+      "answer": "vanishing or fading away quickly, like a mist or a phantom",
+      "created_at": "2025-12-24 18:39:03",
+      "enabled": 1
+    },
+    {
+      "id": 354,
+      "deck_id": 24,
+      "question": "flamboyant",
+      "answer": "characterized by a showy, confident or audacious display",
+      "created_at": "2025-12-24 18:39:03",
+      "enabled": 1
+    },
+    {
+      "id": 355,
+      "deck_id": 24,
+      "question": "forestall",
+      "answer": "prevent something by taking strategic action in advance",
+      "created_at": "2025-12-24 18:39:03",
+      "enabled": 1
+    },
+    {
+      "id": 356,
+      "deck_id": 24,
+      "question": "gainsay",
+      "answer": "deny or refute an assertion or argument",
+      "created_at": "2025-12-24 18:39:03",
+      "enabled": 1
+    },
+    {
+      "id": 357,
+      "deck_id": 24,
+      "question": "galvanize",
+      "answer": "inspire or stir up to action or heightened activity",
+      "created_at": "2025-12-24 18:39:03",
+      "enabled": 1
+    },
+    {
+      "id": 358,
+      "deck_id": 24,
+      "question": "indiscriminate",
+      "answer": "lacking selectivity or judgement",
+      "created_at": "2025-12-24 18:39:03",
+      "enabled": 1
+    },
+    {
+      "id": 359,
+      "deck_id": 24,
+      "question": "innocuous",
+      "answer": "harmless, benign",
+      "created_at": "2025-12-24 18:39:03",
+      "enabled": 1
+    },
+    {
+      "id": 360,
+      "deck_id": 24,
+      "question": "nettlesome",
+      "answer": "causing irritation or annoyance",
+      "created_at": "2025-12-24 18:39:03",
+      "enabled": 1
+    },
+    {
+      "id": 361,
+      "deck_id": 24,
+      "question": "obviate",
+      "answer": "sidestep or bypass a potential problem or difficulty",
+      "created_at": "2025-12-24 18:39:03",
+      "enabled": 1
+    },
+    {
+      "id": 362,
+      "deck_id": 24,
+      "question": "oust",
+      "answer": "displace or eject from a position or place",
+      "created_at": "2025-12-24 18:39:03",
+      "enabled": 1
+    },
+    {
+      "id": 363,
+      "deck_id": 24,
+      "question": "perfidy",
+      "answer": "act of betrayal or unfaithfulness",
+      "created_at": "2025-12-24 18:39:03",
+      "enabled": 1
+    },
+    {
+      "id": 364,
+      "deck_id": 24,
+      "question": "profuse",
+      "answer": "abundant, plentiful",
+      "created_at": "2025-12-24 18:39:03",
+      "enabled": 1
+    },
+    {
+      "id": 365,
+      "deck_id": 24,
+      "question": "pugnacious",
+      "answer": "quick to engage in a conflict or argument",
+      "created_at": "2025-12-24 18:39:03",
+      "enabled": 1
+    },
+    {
+      "id": 366,
+      "deck_id": 24,
+      "question": "sagacious",
+      "answer": "demonstrating wisdom",
+      "created_at": "2025-12-24 18:39:03",
+      "enabled": 1
+    },
+    {
+      "id": 367,
+      "deck_id": 24,
+      "question": "sanguine",
+      "answer": "cheerfully optimistic",
+      "created_at": "2025-12-24 18:39:03",
+      "enabled": 1
+    },
+    {
+      "id": 368,
+      "deck_id": 24,
+      "question": "scant",
+      "answer": "hardly sufficient",
+      "created_at": "2025-12-24 18:39:03",
+      "enabled": 1
+    },
+    {
+      "id": 369,
+      "deck_id": 24,
+      "question": "skullduggery",
+      "answer": "sneaky or dishonest actions",
+      "created_at": "2025-12-24 18:39:03",
+      "enabled": 1
+    },
+    {
+      "id": 370,
+      "deck_id": 24,
+      "question": "utilitarian",
+      "answer": "emphasizing practicality and functionality over aesthetics",
+      "created_at": "2025-12-24 18:39:03",
+      "enabled": 1
+    },
+    {
+      "id": 371,
+      "deck_id": 24,
+      "question": "vapid",
+      "answer": "uninteresting, lacking flavor or spark",
+      "created_at": "2025-12-24 18:39:03",
+      "enabled": 1
+    },
+    {
+      "id": 372,
+      "deck_id": 25,
+      "question": "boorish",
+      "answer": "rude or unrefined in manners",
+      "created_at": "2025-12-24 19:35:32",
+      "enabled": 1
+    },
+    {
+      "id": 373,
+      "deck_id": 25,
+      "question": "brook",
+      "answer": "to tolerate or endure something",
+      "created_at": "2025-12-24 19:35:32",
+      "enabled": 1
+    },
+    {
+      "id": 374,
+      "deck_id": 25,
+      "question": "circumspect",
+      "answer": "cautious or wary cause of certain consequences",
+      "created_at": "2025-12-24 19:35:32",
+      "enabled": 1
+    },
+    {
+      "id": 375,
+      "deck_id": 25,
+      "question": "comity",
+      "answer": "harmony or mutual respect between groups or nations",
+      "created_at": "2025-12-24 19:35:32",
+      "enabled": 1
+    },
+    {
+      "id": 376,
+      "deck_id": 25,
+      "question": "commensurate",
+      "answer": "corresponding in size, extent, or degree; proportionate",
+      "created_at": "2025-12-24 19:35:32",
+      "enabled": 1
+    },
+    {
+      "id": 377,
+      "deck_id": 25,
+      "question": "cordial",
+      "answer": "warm and friendly",
+      "created_at": "2025-12-24 19:35:32",
+      "enabled": 1
+    },
+    {
+      "id": 378,
+      "deck_id": 25,
+      "question": "deleterious",
+      "answer": "causing harm; malign",
+      "created_at": "2025-12-24 19:35:32",
+      "enabled": 1
+    },
+    {
+      "id": 379,
+      "deck_id": 25,
+      "question": "dichotomy",
+      "answer": "a division or contrast between two distinct things",
+      "created_at": "2025-12-24 19:35:32",
+      "enabled": 1
+    },
+    {
+      "id": 380,
+      "deck_id": 25,
+      "question": "edify",
+      "answer": "instruct or improve, morally or intellectually",
+      "created_at": "2025-12-24 19:35:32",
+      "enabled": 1
+    },
+    {
+      "id": 381,
+      "deck_id": 25,
+      "question": "elicit",
+      "answer": "draw out or evoke a response or reaction",
+      "created_at": "2025-12-24 19:35:32",
+      "enabled": 1
+    },
+    {
+      "id": 382,
+      "deck_id": 25,
+      "question": "erudite",
+      "answer": "possessing great knowledge from study or research",
+      "created_at": "2025-12-24 19:35:32",
+      "enabled": 1
+    },
+    {
+      "id": 383,
+      "deck_id": 25,
+      "question": "fecund",
+      "answer": "fertile or highly productive",
+      "created_at": "2025-12-24 19:35:32",
+      "enabled": 1
+    },
+    {
+      "id": 384,
+      "deck_id": 25,
+      "question": "feeble",
+      "answer": "lacking physical strength or vitality",
+      "created_at": "2025-12-24 19:35:32",
+      "enabled": 1
+    },
+    {
+      "id": 385,
+      "deck_id": 25,
+      "question": "felicitous",
+      "answer": "well suited or apt; causing delight or satisfaction",
+      "created_at": "2025-12-24 19:35:32",
+      "enabled": 1
+    },
+    {
+      "id": 386,
+      "deck_id": 25,
+      "question": "forbear",
+      "answer": "refrain or abstain from doing something",
+      "created_at": "2025-12-24 19:35:32",
+      "enabled": 1
+    },
+    {
+      "id": 387,
+      "deck_id": 25,
+      "question": "haphazard",
+      "answer": "lacking clear planning",
+      "created_at": "2025-12-24 19:35:32",
+      "enabled": 1
+    },
+    {
+      "id": 388,
+      "deck_id": 25,
+      "question": "hodgepodge",
+      "answer": "a confusing mixture or assortment of different things",
+      "created_at": "2025-12-24 19:35:32",
+      "enabled": 1
+    },
+    {
+      "id": 389,
+      "deck_id": 25,
+      "question": "impede",
+      "answer": "obstruct or hinder progress",
+      "created_at": "2025-12-24 19:35:32",
+      "enabled": 1
+    },
+    {
+      "id": 390,
+      "deck_id": 25,
+      "question": "impetuous",
+      "answer": "acting quickly without thought or care",
+      "created_at": "2025-12-24 19:35:32",
+      "enabled": 1
+    },
+    {
+      "id": 391,
+      "deck_id": 25,
+      "question": "mordant",
+      "answer": "biting or sharply critical in thought or expression",
+      "created_at": "2025-12-24 19:35:32",
+      "enabled": 1
+    },
+    {
+      "id": 392,
+      "deck_id": 25,
+      "question": "outstrip",
+      "answer": "surpass or do better than",
+      "created_at": "2025-12-24 19:35:32",
+      "enabled": 1
+    },
+    {
+      "id": 393,
+      "deck_id": 25,
+      "question": "precarious",
+      "answer": "not securely held; dependent on uncertain conditions",
+      "created_at": "2025-12-24 19:35:32",
+      "enabled": 1
+    },
+    {
+      "id": 394,
+      "deck_id": 25,
+      "question": "quirky",
+      "answer": "unusual in an endearing or peculiar way",
+      "created_at": "2025-12-24 19:35:32",
+      "enabled": 1
+    },
+    {
+      "id": 395,
+      "deck_id": 25,
+      "question": "repudiate",
+      "answer": "reject or disown",
+      "created_at": "2025-12-24 19:35:32",
+      "enabled": 1
+    },
+    {
+      "id": 396,
+      "deck_id": 25,
+      "question": "tact",
+      "answer": "skill in handling difficult situations",
+      "created_at": "2025-12-24 19:35:32",
+      "enabled": 1
+    },
+    {
+      "id": 397,
+      "deck_id": 25,
+      "question": "trifling",
+      "answer": "lacking significance or importance",
+      "created_at": "2025-12-24 19:35:32",
+      "enabled": 1
+    },
+    {
+      "id": 398,
+      "deck_id": 25,
+      "question": "turbulent",
+      "answer": "full of conflict disorder or confusion",
+      "created_at": "2025-12-24 19:35:32",
+      "enabled": 1
+    },
+    {
+      "id": 399,
+      "deck_id": 26,
+      "question": "acumen",
+      "answer": "quickness and keenness in understanding and judgement",
+      "created_at": "2025-12-24 19:46:46",
+      "enabled": 1
+    },
+    {
+      "id": 400,
+      "deck_id": 26,
+      "question": "ascribe",
+      "answer": "attribute or credit something to a particular cause or source",
+      "created_at": "2025-12-24 19:46:46",
+      "enabled": 1
+    },
+    {
+      "id": 401,
+      "deck_id": 26,
+      "question": "befuddled",
+      "answer": "confused, bewildered or perplexed",
+      "created_at": "2025-12-24 19:46:46",
+      "enabled": 1
+    },
+    {
+      "id": 402,
+      "deck_id": 26,
+      "question": "eschew",
+      "answer": "deliberately avoid or abstain from",
+      "created_at": "2025-12-24 19:46:46",
+      "enabled": 1
+    },
+    {
+      "id": 403,
+      "deck_id": 26,
+      "question": "esoteric",
+      "answer": "intended for or understood by only a specific group",
+      "created_at": "2025-12-24 19:46:46",
+      "enabled": 1
+    },
+    {
+      "id": 404,
+      "deck_id": 26,
+      "question": "exculpate",
+      "answer": "clear from blame or guilt",
+      "created_at": "2025-12-24 19:46:46",
+      "enabled": 1
+    },
+    {
+      "id": 405,
+      "deck_id": 26,
+      "question": "expedite",
+      "answer": "accelerate or speed up a process or action",
+      "created_at": "2025-12-24 19:46:46",
+      "enabled": 1
+    },
+    {
+      "id": 406,
+      "deck_id": 26,
+      "question": "fastidious",
+      "answer": "showing great care and attention to detail",
+      "created_at": "2025-12-24 19:46:46",
+      "enabled": 1
+    },
+    {
+      "id": 407,
+      "deck_id": 26,
+      "question": "feign",
+      "answer": "pretend or simulate",
+      "created_at": "2025-12-24 19:46:46",
+      "enabled": 1
+    },
+    {
+      "id": 408,
+      "deck_id": 26,
+      "question": "furtive",
+      "answer": "sneaky or secretive, especially due to guilt",
+      "created_at": "2025-12-24 19:46:46",
+      "enabled": 1
+    },
+    {
+      "id": 409,
+      "deck_id": 26,
+      "question": "hamper",
+      "answer": "hinder or impede the movement or progress of",
+      "created_at": "2025-12-24 19:46:46",
+      "enabled": 1
+    },
+    {
+      "id": 410,
+      "deck_id": 26,
+      "question": "lament",
+      "answer": "express deep sorrow or regret",
+      "created_at": "2025-12-24 19:46:46",
+      "enabled": 1
+    },
+    {
+      "id": 411,
+      "deck_id": 26,
+      "question": "pensive",
+      "answer": "engaged in deep or serious thought",
+      "created_at": "2025-12-24 19:46:46",
+      "enabled": 1
+    },
+    {
+      "id": 412,
+      "deck_id": 26,
+      "question": "portend",
+      "answer": "indicate or warn that something, often unpleasant is going to happen",
+      "created_at": "2025-12-24 19:46:46",
+      "enabled": 1
+    },
+    {
+      "id": 413,
+      "deck_id": 26,
+      "question": "provincial",
+      "answer": "narrow in perspective; not sophisticated",
+      "created_at": "2025-12-24 19:46:46",
+      "enabled": 1
+    },
+    {
+      "id": 414,
+      "deck_id": 26,
+      "question": "rudimentary",
+      "answer": "basic or elementary; in the earliest stages of development",
+      "created_at": "2025-12-24 19:46:46",
+      "enabled": 1
+    },
+    {
+      "id": 415,
+      "deck_id": 26,
+      "question": "salutary",
+      "answer": "beneficial, especially in promoting health or well-being",
+      "created_at": "2025-12-24 19:46:46",
+      "enabled": 1
+    },
+    {
+      "id": 416,
+      "deck_id": 26,
+      "question": "sever",
+      "answer": "cut off or put an end to",
+      "created_at": "2025-12-24 19:46:46",
+      "enabled": 1
+    },
+    {
+      "id": 417,
+      "deck_id": 26,
+      "question": "slight",
+      "answer": "small in amount; negligible; treat with disrespect",
+      "created_at": "2025-12-24 19:46:46",
+      "enabled": 1
+    },
+    {
+      "id": 418,
+      "deck_id": 26,
+      "question": "stoic",
+      "answer": "unaffected by pain or distress; showing no emotion",
+      "created_at": "2025-12-24 19:46:46",
+      "enabled": 1
+    },
+    {
+      "id": 419,
+      "deck_id": 26,
+      "question": "supersede",
+      "answer": "replace or take the place of",
+      "created_at": "2025-12-24 19:46:46",
+      "enabled": 1
+    },
+    {
+      "id": 420,
+      "deck_id": 26,
+      "question": "tout",
+      "answer": "promote or praise energetically",
+      "created_at": "2025-12-24 19:46:46",
+      "enabled": 1
+    },
+    {
+      "id": 421,
+      "deck_id": 26,
+      "question": "wane",
+      "answer": "decrease in power, size or intensity",
+      "created_at": "2025-12-24 19:46:46",
+      "enabled": 1
+    },
+    {
+      "id": 422,
+      "deck_id": 28,
+      "question": "admonish",
+      "answer": "scold seriously; give urgent advice",
+      "created_at": "2025-12-25 12:30:43",
+      "enabled": 1
+    },
+    {
+      "id": 423,
+      "deck_id": 28,
+      "question": "affectation",
+      "answer": "a pretense or show meant to impress others",
+      "created_at": "2025-12-25 12:30:43",
+      "enabled": 1
+    },
+    {
+      "id": 424,
+      "deck_id": 28,
+      "question": "alleviate",
+      "answer": "lessen the intensity or severity of something negative",
+      "created_at": "2025-12-25 12:30:43",
+      "enabled": 1
+    },
+    {
+      "id": 425,
+      "deck_id": 28,
+      "question": "analogous",
+      "answer": "comparable or similar to",
+      "created_at": "2025-12-25 12:30:43",
+      "enabled": 1
+    },
+    {
+      "id": 426,
+      "deck_id": 28,
+      "question": "bolster",
+      "answer": "lend support or boost",
+      "created_at": "2025-12-25 12:30:43",
+      "enabled": 1
+    },
+    {
+      "id": 427,
+      "deck_id": 28,
+      "question": "chauvinistic",
+      "answer": "excessively patriotic or biased in favor of a group",
+      "created_at": "2025-12-25 12:30:43",
+      "enabled": 1
+    },
+    {
+      "id": 428,
+      "deck_id": 28,
+      "question": "connoisseur",
+      "answer": "a discerning expert in matters of taste",
+      "created_at": "2025-12-25 12:30:43",
+      "enabled": 1
+    },
+    {
+      "id": 429,
+      "deck_id": 28,
+      "question": "dissemble",
+      "answer": "hide or misrepresent one's true feelings or beliefs",
+      "created_at": "2025-12-25 12:30:43",
+      "enabled": 1
+    },
+    {
+      "id": 430,
+      "deck_id": 28,
+      "question": "dogged",
+      "answer": "demonstrating tenacity and persistence",
+      "created_at": "2025-12-25 12:30:43",
+      "enabled": 1
+    },
+    {
+      "id": 431,
+      "deck_id": 28,
+      "question": "dupe",
+      "answer": "trick or fool someone",
+      "created_at": "2025-12-25 12:30:43",
+      "enabled": 1
+    },
+    {
+      "id": 432,
+      "deck_id": 28,
+      "question": "empirical",
+      "answer": "based on observation or experience",
+      "created_at": "2025-12-25 12:30:43",
+      "enabled": 1
+    },
+    {
+      "id": 433,
+      "deck_id": 28,
+      "question": "engender",
+      "answer": "produce or stimulate the development of something",
+      "created_at": "2025-12-25 12:30:43",
+      "enabled": 1
+    },
+    {
+      "id": 434,
+      "deck_id": 28,
+      "question": "entitled",
+      "answer": "assuming oneself to be deserving of special rights",
+      "created_at": "2025-12-25 12:30:43",
+      "enabled": 1
+    },
+    {
+      "id": 435,
+      "deck_id": 28,
+      "question": "pertinacious",
+      "answer": "stubbornly holding onto a belief or course of action",
+      "created_at": "2025-12-25 12:30:43",
+      "enabled": 1
+    },
+    {
+      "id": 436,
+      "deck_id": 28,
+      "question": "presumptuous",
+      "answer": "overstepping boundaries",
+      "created_at": "2025-12-25 12:30:43",
+      "enabled": 1
+    },
+    {
+      "id": 437,
+      "deck_id": 28,
+      "question": "probity",
+      "answer": "having strong ethical standards",
+      "created_at": "2025-12-25 12:30:43",
+      "enabled": 1
+    },
+    {
+      "id": 438,
+      "deck_id": 28,
+      "question": "proliferate",
+      "answer": "rapidly increase or multiply in number",
+      "created_at": "2025-12-25 12:30:43",
+      "enabled": 1
+    },
+    {
+      "id": 439,
+      "deck_id": 28,
+      "question": "specious",
+      "answer": "seemingly reasonable but actually wrong",
+      "created_at": "2025-12-25 12:30:43",
+      "enabled": 1
+    },
+    {
+      "id": 440,
+      "deck_id": 28,
+      "question": "spurious",
+      "answer": "not genuine",
+      "created_at": "2025-12-25 12:30:43",
+      "enabled": 1
+    },
+    {
+      "id": 441,
+      "deck_id": 28,
+      "question": "subvert",
+      "answer": "undermine or weaken, typically an authority",
+      "created_at": "2025-12-25 12:30:43",
+      "enabled": 1
+    },
+    {
+      "id": 442,
+      "deck_id": 28,
+      "question": "timorous",
+      "answer": "displaying nervousness; lacking confidence",
+      "created_at": "2025-12-25 12:30:43",
+      "enabled": 1
+    },
+    {
+      "id": 443,
+      "deck_id": 28,
+      "question": "tortuous",
+      "answer": "overly complicated",
+      "created_at": "2025-12-25 12:30:43",
+      "enabled": 1
+    },
+    {
+      "id": 444,
+      "deck_id": 28,
+      "question": "tractable",
+      "answer": "easily managed or controlled",
+      "created_at": "2025-12-25 12:30:43",
+      "enabled": 1
+    },
+    {
+      "id": 445,
+      "deck_id": 28,
+      "question": "transient",
+      "answer": "not lasting, enduring, permanent",
+      "created_at": "2025-12-25 12:30:43",
+      "enabled": 1
+    },
+    {
+      "id": 446,
+      "deck_id": 28,
+      "question": "ubiquitous",
+      "answer": "being everywhere at once",
+      "created_at": "2025-12-25 12:30:43",
+      "enabled": 1
+    },
+    {
+      "id": 447,
+      "deck_id": 28,
+      "question": "underscore",
+      "answer": "emphasize or show the importance of something",
+      "created_at": "2025-12-25 12:30:43",
+      "enabled": 1
+    },
+    {
+      "id": 448,
+      "deck_id": 28,
+      "question": "venal",
+      "answer": "open to bribery",
+      "created_at": "2025-12-25 12:30:43",
+      "enabled": 1
+    },
+    {
+      "id": 449,
+      "deck_id": 28,
+      "question": "venerate",
+      "answer": "regard with deep respect",
+      "created_at": "2025-12-25 12:30:43",
+      "enabled": 1
+    },
+    {
+      "id": 450,
+      "deck_id": 28,
+      "question": "appease",
+      "answer": "satisfy or calm down",
+      "created_at": "2025-12-25 12:30:43",
+      "enabled": 1
+    },
+    {
+      "id": 451,
+      "deck_id": 28,
+      "question": "clamorous",
+      "answer": "making a loud and insistent noise",
+      "created_at": "2025-12-25 12:30:43",
+      "enabled": 1
+    },
+    {
+      "id": 452,
+      "deck_id": 28,
+      "question": "dearth",
+      "answer": "lack of something in a particular area",
+      "created_at": "2025-12-25 12:30:43",
+      "enabled": 1
+    },
+    {
+      "id": 453,
+      "deck_id": 28,
+      "question": "indefatigable",
+      "answer": "excessively energetic or eager",
+      "created_at": "2025-12-25 12:30:43",
+      "enabled": 1
+    },
+    {
+      "id": 454,
+      "deck_id": 28,
+      "question": "insular",
+      "answer": "limited in outlook or experience",
+      "created_at": "2025-12-25 12:30:43",
+      "enabled": 1
+    },
+    {
+      "id": 455,
+      "deck_id": 28,
+      "question": "intransigent",
+      "answer": "refusing to compromise; stubborn",
+      "created_at": "2025-12-25 12:30:43",
+      "enabled": 1
+    },
+    {
+      "id": 456,
+      "deck_id": 28,
+      "question": "intrepid",
+      "answer": "resolutely fearless; brave",
+      "created_at": "2025-12-25 12:30:43",
+      "enabled": 1
+    },
+    {
+      "id": 457,
+      "deck_id": 28,
+      "question": "irreverent",
+      "answer": "lacking proper respect",
+      "created_at": "2025-12-25 12:30:43",
+      "enabled": 1
+    },
+    {
+      "id": 458,
+      "deck_id": 28,
+      "question": "loathe",
+      "answer": "dislike greatly, often with disgust",
+      "created_at": "2025-12-25 12:30:43",
+      "enabled": 1
+    },
+    {
+      "id": 459,
+      "deck_id": 28,
+      "question": "malign",
+      "answer": "evil and harmful",
+      "created_at": "2025-12-25 12:30:43",
+      "enabled": 1
+    },
+    {
+      "id": 460,
+      "deck_id": 28,
+      "question": "neophyte",
+      "answer": "amateur or novice in a field",
+      "created_at": "2025-12-25 12:30:43",
+      "enabled": 1
+    },
+    {
+      "id": 461,
+      "deck_id": 28,
+      "question": "plastic",
+      "answer": "capable of being molded; artificial",
+      "created_at": "2025-12-25 12:30:43",
+      "enabled": 1
+    },
+    {
+      "id": 462,
+      "deck_id": 28,
+      "question": "platitude",
+      "answer": "a trite or banal remark or statement",
+      "created_at": "2025-12-25 12:30:43",
+      "enabled": 1
+    },
+    {
+      "id": 463,
+      "deck_id": 28,
+      "question": "prescient",
+      "answer": "possessing foresight of upcoming events",
+      "created_at": "2025-12-25 12:30:43",
+      "enabled": 1
+    },
+    {
+      "id": 464,
+      "deck_id": 28,
+      "question": "pristine",
+      "answer": "in its original unspoiled state",
+      "created_at": "2025-12-25 12:30:43",
+      "enabled": 1
+    },
+    {
+      "id": 465,
+      "deck_id": 28,
+      "question": "reproach",
+      "answer": "express criticism towards",
+      "created_at": "2025-12-25 12:30:43",
+      "enabled": 1
+    },
+    {
+      "id": 466,
+      "deck_id": 28,
+      "question": "salubrious",
+      "answer": "promoting health, well-being; pleasant",
+      "created_at": "2025-12-25 12:30:43",
+      "enabled": 1
+    },
+    {
+      "id": 467,
+      "deck_id": 28,
+      "question": "sanction",
+      "answer": "authorize, permit; penalize, punish",
+      "created_at": "2025-12-25 12:30:43",
+      "enabled": 1
+    },
+    {
+      "id": 468,
+      "deck_id": 28,
+      "question": "sedulous",
+      "answer": "paying attention to details; diligent",
+      "created_at": "2025-12-25 12:30:43",
+      "enabled": 1
+    },
+    {
+      "id": 469,
+      "deck_id": 28,
+      "question": "soporific",
+      "answer": "causing sleep or lethargy",
+      "created_at": "2025-12-25 12:30:43",
+      "enabled": 1
+    },
+    {
+      "id": 470,
+      "deck_id": 28,
+      "question": "stern",
+      "answer": "hard, harsh, or severe",
+      "created_at": "2025-12-25 12:30:43",
+      "enabled": 1
+    },
+    {
+      "id": 471,
+      "deck_id": 28,
+      "question": "tendentious",
+      "answer": "promoting or expressing a controversial view",
+      "created_at": "2025-12-25 12:30:43",
+      "enabled": 1
+    },
+    {
+      "id": 472,
+      "deck_id": 28,
+      "question": "conjectural",
+      "answer": "pertaining to a guess or inference made with limited data",
+      "created_at": "2025-12-25 12:30:43",
+      "enabled": 1
+    },
+    {
+      "id": 473,
+      "deck_id": 28,
+      "question": "convivial",
+      "answer": "demonstrating a jovial nature or a fondness for festivities and companionship",
+      "created_at": "2025-12-25 12:30:43",
+      "enabled": 1
+    },
+    {
+      "id": 474,
+      "deck_id": 28,
+      "question": "decadent",
+      "answer": "marked by or indicative of a decline in moral values or cultural standards",
+      "created_at": "2025-12-25 12:30:43",
+      "enabled": 1
+    },
+    {
+      "id": 475,
+      "deck_id": 28,
+      "question": "egregious",
+      "answer": "remarkably bad or shocking",
+      "created_at": "2025-12-25 12:30:43",
+      "enabled": 1
+    },
+    {
+      "id": 476,
+      "deck_id": 28,
+      "question": "evanescent",
+      "answer": "vanishing or fading away quickly, like a mist or a phantom",
+      "created_at": "2025-12-25 12:30:43",
+      "enabled": 1
+    },
+    {
+      "id": 477,
+      "deck_id": 28,
+      "question": "flamboyant",
+      "answer": "characterized by a showy, confident or audacious display",
+      "created_at": "2025-12-25 12:30:43",
+      "enabled": 1
+    },
+    {
+      "id": 478,
+      "deck_id": 28,
+      "question": "forestall",
+      "answer": "prevent something by taking strategic action in advance",
+      "created_at": "2025-12-25 12:30:43",
+      "enabled": 1
+    },
+    {
+      "id": 479,
+      "deck_id": 28,
+      "question": "gainsay",
+      "answer": "deny or refute an assertion or argument",
+      "created_at": "2025-12-25 12:30:43",
+      "enabled": 1
+    },
+    {
+      "id": 480,
+      "deck_id": 28,
+      "question": "galvanize",
+      "answer": "inspire or stir up to action or heightened activity",
+      "created_at": "2025-12-25 12:30:43",
+      "enabled": 1
+    },
+    {
+      "id": 481,
+      "deck_id": 28,
+      "question": "indiscriminate",
+      "answer": "lacking selectivity or judgement",
+      "created_at": "2025-12-25 12:30:43",
+      "enabled": 1
+    },
+    {
+      "id": 482,
+      "deck_id": 28,
+      "question": "innocuous",
+      "answer": "harmless, benign",
+      "created_at": "2025-12-25 12:30:43",
+      "enabled": 1
+    },
+    {
+      "id": 483,
+      "deck_id": 28,
+      "question": "nettlesome",
+      "answer": "causing irritation or annoyance",
+      "created_at": "2025-12-25 12:30:43",
+      "enabled": 1
+    },
+    {
+      "id": 484,
+      "deck_id": 28,
+      "question": "obviate",
+      "answer": "sidestep or bypass a potential problem or difficulty",
+      "created_at": "2025-12-25 12:30:43",
+      "enabled": 1
+    },
+    {
+      "id": 485,
+      "deck_id": 28,
+      "question": "oust",
+      "answer": "displace or eject from a position or place",
+      "created_at": "2025-12-25 12:30:43",
+      "enabled": 1
+    },
+    {
+      "id": 486,
+      "deck_id": 28,
+      "question": "perfidy",
+      "answer": "act of betrayal or unfaithfulness",
+      "created_at": "2025-12-25 12:30:43",
+      "enabled": 1
+    },
+    {
+      "id": 487,
+      "deck_id": 28,
+      "question": "profuse",
+      "answer": "abundant, plentiful",
+      "created_at": "2025-12-25 12:30:43",
+      "enabled": 1
+    },
+    {
+      "id": 488,
+      "deck_id": 28,
+      "question": "pugnacious",
+      "answer": "quick to engage in a conflict or argument",
+      "created_at": "2025-12-25 12:30:43",
+      "enabled": 1
+    },
+    {
+      "id": 489,
+      "deck_id": 28,
+      "question": "sagacious",
+      "answer": "demonstrating wisdom",
+      "created_at": "2025-12-25 12:30:43",
+      "enabled": 1
+    },
+    {
+      "id": 490,
+      "deck_id": 28,
+      "question": "sanguine",
+      "answer": "cheerfully optimistic",
+      "created_at": "2025-12-25 12:30:43",
+      "enabled": 1
+    },
+    {
+      "id": 491,
+      "deck_id": 28,
+      "question": "scant",
+      "answer": "hardly sufficient",
+      "created_at": "2025-12-25 12:30:43",
+      "enabled": 1
+    },
+    {
+      "id": 492,
+      "deck_id": 28,
+      "question": "skullduggery",
+      "answer": "sneaky or dishonest actions",
+      "created_at": "2025-12-25 12:30:43",
+      "enabled": 1
+    },
+    {
+      "id": 493,
+      "deck_id": 28,
+      "question": "utilitarian",
+      "answer": "emphasizing practicality and functionality over aesthetics",
+      "created_at": "2025-12-25 12:30:43",
+      "enabled": 1
+    },
+    {
+      "id": 494,
+      "deck_id": 28,
+      "question": "vapid",
+      "answer": "uninteresting, lacking flavor or spark",
+      "created_at": "2025-12-25 12:30:43",
+      "enabled": 1
+    },
+    {
+      "id": 495,
+      "deck_id": 31,
+      "question": "acumen",
+      "answer": "quickness and keenness in understanding and judgement",
+      "created_at": "2026-01-03 16:03:27",
+      "enabled": 1
+    },
+    {
+      "id": 496,
+      "deck_id": 31,
+      "question": "ascribe",
+      "answer": "attribute or credit something to a particular cause or source",
+      "created_at": "2026-01-03 16:03:27",
+      "enabled": 1
+    },
+    {
+      "id": 497,
+      "deck_id": 31,
+      "question": "befuddled",
+      "answer": "confused, bewildered or perplexed",
+      "created_at": "2026-01-03 16:03:27",
+      "enabled": 1
+    },
+    {
+      "id": 498,
+      "deck_id": 31,
+      "question": "eschew",
+      "answer": "deliberately avoid or abstain from",
+      "created_at": "2026-01-03 16:03:27",
+      "enabled": 1
+    },
+    {
+      "id": 499,
+      "deck_id": 31,
+      "question": "esoteric",
+      "answer": "intended for or understood by only a specific group",
+      "created_at": "2026-01-03 16:03:27",
+      "enabled": 1
+    },
+    {
+      "id": 500,
+      "deck_id": 31,
+      "question": "exculpate",
+      "answer": "clear from blame or guilt",
+      "created_at": "2026-01-03 16:03:27",
+      "enabled": 1
+    },
+    {
+      "id": 501,
+      "deck_id": 31,
+      "question": "expedite",
+      "answer": "accelerate or speed up a process or action",
+      "created_at": "2026-01-03 16:03:27",
+      "enabled": 1
+    },
+    {
+      "id": 502,
+      "deck_id": 31,
+      "question": "fastidious",
+      "answer": "showing great care and attention to detail",
+      "created_at": "2026-01-03 16:03:27",
+      "enabled": 1
+    },
+    {
+      "id": 503,
+      "deck_id": 31,
+      "question": "feign",
+      "answer": "pretend or simulate",
+      "created_at": "2026-01-03 16:03:27",
+      "enabled": 1
+    },
+    {
+      "id": 504,
+      "deck_id": 31,
+      "question": "furtive",
+      "answer": "sneaky or secretive, especially due to guilt",
+      "created_at": "2026-01-03 16:03:27",
+      "enabled": 1
+    },
+    {
+      "id": 505,
+      "deck_id": 31,
+      "question": "hamper",
+      "answer": "hinder or impede the movement or progress of",
+      "created_at": "2026-01-03 16:03:27",
+      "enabled": 1
+    },
+    {
+      "id": 506,
+      "deck_id": 31,
+      "question": "lament",
+      "answer": "express deep sorrow or regret",
+      "created_at": "2026-01-03 16:03:27",
+      "enabled": 1
+    },
+    {
+      "id": 507,
+      "deck_id": 31,
+      "question": "pensive",
+      "answer": "engaged in deep or serious thought",
+      "created_at": "2026-01-03 16:03:27",
+      "enabled": 1
+    },
+    {
+      "id": 508,
+      "deck_id": 31,
+      "question": "portend",
+      "answer": "indicate or warn that something, often unpleasant is going to happen",
+      "created_at": "2026-01-03 16:03:27",
+      "enabled": 1
+    },
+    {
+      "id": 509,
+      "deck_id": 31,
+      "question": "provincial",
+      "answer": "narrow in perspective; not sophisticated",
+      "created_at": "2026-01-03 16:03:27",
+      "enabled": 1
+    },
+    {
+      "id": 510,
+      "deck_id": 31,
+      "question": "rudimentary",
+      "answer": "basic or elementary; in the earliest stages of development",
+      "created_at": "2026-01-03 16:03:27",
+      "enabled": 1
+    },
+    {
+      "id": 511,
+      "deck_id": 31,
+      "question": "salutary",
+      "answer": "beneficial, especially in promoting health or well-being",
+      "created_at": "2026-01-03 16:03:27",
+      "enabled": 1
+    },
+    {
+      "id": 512,
+      "deck_id": 31,
+      "question": "sever",
+      "answer": "cut off or put an end to",
+      "created_at": "2026-01-03 16:03:27",
+      "enabled": 1
+    },
+    {
+      "id": 513,
+      "deck_id": 31,
+      "question": "slight",
+      "answer": "small in amount; negligible; treat with disrespect",
+      "created_at": "2026-01-03 16:03:27",
+      "enabled": 1
+    },
+    {
+      "id": 514,
+      "deck_id": 31,
+      "question": "stoic",
+      "answer": "unaffected by pain or distress; showing no emotion",
+      "created_at": "2026-01-03 16:03:27",
+      "enabled": 1
+    },
+    {
+      "id": 515,
+      "deck_id": 31,
+      "question": "supersede",
+      "answer": "replace or take the place of",
+      "created_at": "2026-01-03 16:03:27",
+      "enabled": 1
+    },
+    {
+      "id": 516,
+      "deck_id": 31,
+      "question": "tout",
+      "answer": "promote or praise energetically",
+      "created_at": "2026-01-03 16:03:27",
+      "enabled": 1
+    },
+    {
+      "id": 517,
+      "deck_id": 31,
+      "question": "wane",
+      "answer": "decrease in power, size or intensity",
+      "created_at": "2026-01-03 16:03:27",
+      "enabled": 1
+    },
+    {
+      "id": 518,
+      "deck_id": 31,
+      "question": "boorish",
+      "answer": "rude or unrefined in manners",
+      "created_at": "2026-01-03 16:03:27",
+      "enabled": 1
+    },
+    {
+      "id": 519,
+      "deck_id": 31,
+      "question": "brook",
+      "answer": "to tolerate or endure something",
+      "created_at": "2026-01-03 16:03:27",
+      "enabled": 1
+    },
+    {
+      "id": 520,
+      "deck_id": 31,
+      "question": "circumspect",
+      "answer": "cautious or wary cause of certain consequences",
+      "created_at": "2026-01-03 16:03:27",
+      "enabled": 1
+    },
+    {
+      "id": 521,
+      "deck_id": 31,
+      "question": "comity",
+      "answer": "harmony or mutual respect between groups or nations",
+      "created_at": "2026-01-03 16:03:27",
+      "enabled": 1
+    },
+    {
+      "id": 522,
+      "deck_id": 31,
+      "question": "commensurate",
+      "answer": "corresponding in size, extent, or degree; proportionate",
+      "created_at": "2026-01-03 16:03:27",
+      "enabled": 1
+    },
+    {
+      "id": 523,
+      "deck_id": 31,
+      "question": "cordial",
+      "answer": "warm and friendly",
+      "created_at": "2026-01-03 16:03:27",
+      "enabled": 1
+    },
+    {
+      "id": 524,
+      "deck_id": 31,
+      "question": "deleterious",
+      "answer": "causing harm; malign",
+      "created_at": "2026-01-03 16:03:27",
+      "enabled": 1
+    },
+    {
+      "id": 525,
+      "deck_id": 31,
+      "question": "dichotomy",
+      "answer": "a division or contrast between two distinct things",
+      "created_at": "2026-01-03 16:03:27",
+      "enabled": 1
+    },
+    {
+      "id": 526,
+      "deck_id": 31,
+      "question": "edify",
+      "answer": "instruct or improve, morally or intellectually",
+      "created_at": "2026-01-03 16:03:27",
+      "enabled": 1
+    },
+    {
+      "id": 527,
+      "deck_id": 31,
+      "question": "elicit",
+      "answer": "draw out or evoke a response or reaction",
+      "created_at": "2026-01-03 16:03:27",
+      "enabled": 1
+    },
+    {
+      "id": 528,
+      "deck_id": 31,
+      "question": "erudite",
+      "answer": "possessing great knowledge from study or research",
+      "created_at": "2026-01-03 16:03:27",
+      "enabled": 1
+    },
+    {
+      "id": 529,
+      "deck_id": 31,
+      "question": "fecund",
+      "answer": "fertile or highly productive",
+      "created_at": "2026-01-03 16:03:27",
+      "enabled": 1
+    },
+    {
+      "id": 530,
+      "deck_id": 31,
+      "question": "feeble",
+      "answer": "lacking physical strength or vitality",
+      "created_at": "2026-01-03 16:03:27",
+      "enabled": 1
+    },
+    {
+      "id": 531,
+      "deck_id": 31,
+      "question": "felicitous",
+      "answer": "well suited or apt; causing delight or satisfaction",
+      "created_at": "2026-01-03 16:03:27",
+      "enabled": 1
+    },
+    {
+      "id": 532,
+      "deck_id": 31,
+      "question": "forbear",
+      "answer": "refrain or abstain from doing something",
+      "created_at": "2026-01-03 16:03:27",
+      "enabled": 1
+    },
+    {
+      "id": 533,
+      "deck_id": 31,
+      "question": "haphazard",
+      "answer": "lacking clear planning",
+      "created_at": "2026-01-03 16:03:27",
+      "enabled": 1
+    },
+    {
+      "id": 534,
+      "deck_id": 31,
+      "question": "hodgepodge",
+      "answer": "a confusing mixture or assortment of different things",
+      "created_at": "2026-01-03 16:03:27",
+      "enabled": 1
+    },
+    {
+      "id": 535,
+      "deck_id": 31,
+      "question": "impede",
+      "answer": "obstruct or hinder progress",
+      "created_at": "2026-01-03 16:03:27",
+      "enabled": 1
+    },
+    {
+      "id": 536,
+      "deck_id": 31,
+      "question": "impetuous",
+      "answer": "acting quickly without thought or care",
+      "created_at": "2026-01-03 16:03:27",
+      "enabled": 1
+    },
+    {
+      "id": 537,
+      "deck_id": 31,
+      "question": "mordant",
+      "answer": "biting or sharply critical in thought or expression",
+      "created_at": "2026-01-03 16:03:27",
+      "enabled": 1
+    },
+    {
+      "id": 538,
+      "deck_id": 31,
+      "question": "outstrip",
+      "answer": "surpass or do better than",
+      "created_at": "2026-01-03 16:03:27",
+      "enabled": 1
+    },
+    {
+      "id": 539,
+      "deck_id": 31,
+      "question": "precarious",
+      "answer": "not securely held; dependent on uncertain conditions",
+      "created_at": "2026-01-03 16:03:27",
+      "enabled": 1
+    },
+    {
+      "id": 540,
+      "deck_id": 31,
+      "question": "quirky",
+      "answer": "unusual in an endearing or peculiar way",
+      "created_at": "2026-01-03 16:03:27",
+      "enabled": 1
+    },
+    {
+      "id": 541,
+      "deck_id": 31,
+      "question": "repudiate",
+      "answer": "reject or disown",
+      "created_at": "2026-01-03 16:03:27",
+      "enabled": 1
+    },
+    {
+      "id": 542,
+      "deck_id": 31,
+      "question": "tact",
+      "answer": "skill in handling difficult situations",
+      "created_at": "2026-01-03 16:03:27",
+      "enabled": 1
+    },
+    {
+      "id": 543,
+      "deck_id": 31,
+      "question": "trifling",
+      "answer": "lacking significance or importance",
+      "created_at": "2026-01-03 16:03:27",
+      "enabled": 1
+    },
+    {
+      "id": 544,
+      "deck_id": 31,
+      "question": "turbulent",
+      "answer": "full of conflict disorder or confusion",
+      "created_at": "2026-01-03 16:03:27",
+      "enabled": 1
+    },
+    {
+      "id": 545,
+      "deck_id": 31,
+      "question": "conjectural",
+      "answer": "pertaining to a guess or inference made with limited data",
+      "created_at": "2026-01-03 16:03:27",
+      "enabled": 1
+    },
+    {
+      "id": 546,
+      "deck_id": 31,
+      "question": "convivial",
+      "answer": "demonstrating a jovial nature or a fondness for festivities and companionship",
+      "created_at": "2026-01-03 16:03:28",
+      "enabled": 1
+    },
+    {
+      "id": 547,
+      "deck_id": 31,
+      "question": "decadent",
+      "answer": "marked by or indicative of a decline in moral values or cultural standards",
+      "created_at": "2026-01-03 16:03:28",
+      "enabled": 1
+    },
+    {
+      "id": 548,
+      "deck_id": 31,
+      "question": "egregious",
+      "answer": "remarkably bad or shocking",
+      "created_at": "2026-01-03 16:03:28",
+      "enabled": 1
+    },
+    {
+      "id": 549,
+      "deck_id": 31,
+      "question": "evanescent",
+      "answer": "vanishing or fading away quickly, like a mist or a phantom",
+      "created_at": "2026-01-03 16:03:28",
+      "enabled": 1
+    },
+    {
+      "id": 550,
+      "deck_id": 31,
+      "question": "flamboyant",
+      "answer": "characterized by a showy, confident or audacious display",
+      "created_at": "2026-01-03 16:03:28",
+      "enabled": 1
+    },
+    {
+      "id": 551,
+      "deck_id": 31,
+      "question": "forestall",
+      "answer": "prevent something by taking strategic action in advance",
+      "created_at": "2026-01-03 16:03:28",
+      "enabled": 1
+    },
+    {
+      "id": 552,
+      "deck_id": 31,
+      "question": "gainsay",
+      "answer": "deny or refute an assertion or argument",
+      "created_at": "2026-01-03 16:03:28",
+      "enabled": 1
+    },
+    {
+      "id": 553,
+      "deck_id": 31,
+      "question": "galvanize",
+      "answer": "inspire or stir up to action or heightened activity",
+      "created_at": "2026-01-03 16:03:28",
+      "enabled": 1
+    },
+    {
+      "id": 554,
+      "deck_id": 31,
+      "question": "indiscriminate",
+      "answer": "lacking selectivity or judgement",
+      "created_at": "2026-01-03 16:03:28",
+      "enabled": 1
+    },
+    {
+      "id": 555,
+      "deck_id": 31,
+      "question": "innocuous",
+      "answer": "harmless, benign",
+      "created_at": "2026-01-03 16:03:28",
+      "enabled": 1
+    },
+    {
+      "id": 556,
+      "deck_id": 31,
+      "question": "nettlesome",
+      "answer": "causing irritation or annoyance",
+      "created_at": "2026-01-03 16:03:28",
+      "enabled": 1
+    },
+    {
+      "id": 557,
+      "deck_id": 31,
+      "question": "obviate",
+      "answer": "sidestep or bypass a potential problem or difficulty",
+      "created_at": "2026-01-03 16:03:28",
+      "enabled": 1
+    },
+    {
+      "id": 558,
+      "deck_id": 31,
+      "question": "oust",
+      "answer": "displace or eject from a position or place",
+      "created_at": "2026-01-03 16:03:28",
+      "enabled": 1
+    },
+    {
+      "id": 559,
+      "deck_id": 31,
+      "question": "perfidy",
+      "answer": "act of betrayal or unfaithfulness",
+      "created_at": "2026-01-03 16:03:28",
+      "enabled": 1
+    },
+    {
+      "id": 560,
+      "deck_id": 31,
+      "question": "profuse",
+      "answer": "abundant, plentiful",
+      "created_at": "2026-01-03 16:03:28",
+      "enabled": 1
+    },
+    {
+      "id": 561,
+      "deck_id": 31,
+      "question": "pugnacious",
+      "answer": "quick to engage in a conflict or argument",
+      "created_at": "2026-01-03 16:03:28",
+      "enabled": 1
+    },
+    {
+      "id": 562,
+      "deck_id": 31,
+      "question": "sagacious",
+      "answer": "demonstrating wisdom",
+      "created_at": "2026-01-03 16:03:28",
+      "enabled": 1
+    },
+    {
+      "id": 563,
+      "deck_id": 31,
+      "question": "sanguine",
+      "answer": "cheerfully optimistic",
+      "created_at": "2026-01-03 16:03:28",
+      "enabled": 1
+    },
+    {
+      "id": 564,
+      "deck_id": 31,
+      "question": "scant",
+      "answer": "hardly sufficient",
+      "created_at": "2026-01-03 16:03:28",
+      "enabled": 1
+    },
+    {
+      "id": 565,
+      "deck_id": 31,
+      "question": "skullduggery",
+      "answer": "sneaky or dishonest actions",
+      "created_at": "2026-01-03 16:03:28",
+      "enabled": 1
+    },
+    {
+      "id": 566,
+      "deck_id": 31,
+      "question": "utilitarian",
+      "answer": "emphasizing practicality and functionality over aesthetics",
+      "created_at": "2026-01-03 16:03:28",
+      "enabled": 1
+    },
+    {
+      "id": 567,
+      "deck_id": 31,
+      "question": "vapid",
+      "answer": "uninteresting, lacking flavor or spark",
+      "created_at": "2026-01-03 16:03:28",
+      "enabled": 1
+    },
+    {
+      "id": 568,
+      "deck_id": 31,
+      "question": "appease",
+      "answer": "satisfy or calm down",
+      "created_at": "2026-01-03 16:03:28",
+      "enabled": 1
+    },
+    {
+      "id": 569,
+      "deck_id": 31,
+      "question": "clamorous",
+      "answer": "making a loud and insistent noise",
+      "created_at": "2026-01-03 16:03:28",
+      "enabled": 1
+    },
+    {
+      "id": 570,
+      "deck_id": 31,
+      "question": "dearth",
+      "answer": "lack of something in a particular area",
+      "created_at": "2026-01-03 16:03:28",
+      "enabled": 1
+    },
+    {
+      "id": 571,
+      "deck_id": 31,
+      "question": "indefatigable",
+      "answer": "excessively energetic or eager",
+      "created_at": "2026-01-03 16:03:28",
+      "enabled": 1
+    },
+    {
+      "id": 572,
+      "deck_id": 31,
+      "question": "insular",
+      "answer": "limited in outlook or experience",
+      "created_at": "2026-01-03 16:03:28",
+      "enabled": 1
+    },
+    {
+      "id": 573,
+      "deck_id": 31,
+      "question": "intransigent",
+      "answer": "refusing to compromise; stubborn",
+      "created_at": "2026-01-03 16:03:28",
+      "enabled": 1
+    },
+    {
+      "id": 574,
+      "deck_id": 31,
+      "question": "intrepid",
+      "answer": "resolutely fearless; brave",
+      "created_at": "2026-01-03 16:03:28",
+      "enabled": 1
+    },
+    {
+      "id": 575,
+      "deck_id": 31,
+      "question": "irreverent",
+      "answer": "lacking proper respect",
+      "created_at": "2026-01-03 16:03:28",
+      "enabled": 1
+    },
+    {
+      "id": 576,
+      "deck_id": 31,
+      "question": "loathe",
+      "answer": "dislike greatly, often with disgust",
+      "created_at": "2026-01-03 16:03:28",
+      "enabled": 1
+    },
+    {
+      "id": 577,
+      "deck_id": 31,
+      "question": "malign",
+      "answer": "evil and harmful",
+      "created_at": "2026-01-03 16:03:28",
+      "enabled": 1
+    },
+    {
+      "id": 578,
+      "deck_id": 31,
+      "question": "neophyte",
+      "answer": "amateur or novice in a field",
+      "created_at": "2026-01-03 16:03:28",
+      "enabled": 1
+    },
+    {
+      "id": 579,
+      "deck_id": 31,
+      "question": "plastic",
+      "answer": "capable of being molded; artificial",
+      "created_at": "2026-01-03 16:03:28",
+      "enabled": 1
+    },
+    {
+      "id": 580,
+      "deck_id": 31,
+      "question": "platitude",
+      "answer": "a trite or banal remark or statement",
+      "created_at": "2026-01-03 16:03:28",
+      "enabled": 1
+    },
+    {
+      "id": 581,
+      "deck_id": 31,
+      "question": "prescient",
+      "answer": "possessing foresight of upcoming events",
+      "created_at": "2026-01-03 16:03:28",
+      "enabled": 1
+    },
+    {
+      "id": 582,
+      "deck_id": 31,
+      "question": "pristine",
+      "answer": "in its original unspoiled state",
+      "created_at": "2026-01-03 16:03:28",
+      "enabled": 1
+    },
+    {
+      "id": 583,
+      "deck_id": 31,
+      "question": "reproach",
+      "answer": "express criticism towards",
+      "created_at": "2026-01-03 16:03:28",
+      "enabled": 1
+    },
+    {
+      "id": 584,
+      "deck_id": 31,
+      "question": "salubrious",
+      "answer": "promoting health, well-being; pleasant",
+      "created_at": "2026-01-03 16:03:28",
+      "enabled": 1
+    },
+    {
+      "id": 585,
+      "deck_id": 31,
+      "question": "sanction",
+      "answer": "authorize, permit; penalize, punish",
+      "created_at": "2026-01-03 16:03:28",
+      "enabled": 1
+    },
+    {
+      "id": 586,
+      "deck_id": 31,
+      "question": "sedulous",
+      "answer": "paying attention to details; diligent",
+      "created_at": "2026-01-03 16:03:28",
+      "enabled": 1
+    },
+    {
+      "id": 587,
+      "deck_id": 31,
+      "question": "soporific",
+      "answer": "causing sleep or lethargy",
+      "created_at": "2026-01-03 16:03:28",
+      "enabled": 1
+    },
+    {
+      "id": 588,
+      "deck_id": 31,
+      "question": "stern",
+      "answer": "hard, harsh, or severe",
+      "created_at": "2026-01-03 16:03:28",
+      "enabled": 1
+    },
+    {
+      "id": 589,
+      "deck_id": 31,
+      "question": "tendentious",
+      "answer": "promoting or expressing a controversial view",
+      "created_at": "2026-01-03 16:03:28",
+      "enabled": 1
+    },
+    {
+      "id": 590,
+      "deck_id": 31,
+      "question": "admonish",
+      "answer": "scold seriously; give urgent advice",
+      "created_at": "2026-01-03 16:03:28",
+      "enabled": 1
+    },
+    {
+      "id": 591,
+      "deck_id": 31,
+      "question": "affectation",
+      "answer": "a pretense or show meant to impress others",
+      "created_at": "2026-01-03 16:03:28",
+      "enabled": 1
+    },
+    {
+      "id": 592,
+      "deck_id": 31,
+      "question": "alleviate",
+      "answer": "lessen the intensity or severity of something negative",
+      "created_at": "2026-01-03 16:03:28",
+      "enabled": 1
+    },
+    {
+      "id": 593,
+      "deck_id": 31,
+      "question": "analogous",
+      "answer": "comparable or similar to",
+      "created_at": "2026-01-03 16:03:28",
+      "enabled": 1
+    },
+    {
+      "id": 594,
+      "deck_id": 31,
+      "question": "bolster",
+      "answer": "lend support or boost",
+      "created_at": "2026-01-03 16:03:28",
+      "enabled": 1
+    },
+    {
+      "id": 595,
+      "deck_id": 31,
+      "question": "chauvinistic",
+      "answer": "excessively patriotic or biased in favor of a group",
+      "created_at": "2026-01-03 16:03:28",
+      "enabled": 1
+    },
+    {
+      "id": 596,
+      "deck_id": 31,
+      "question": "connoisseur",
+      "answer": "a discerning expert in matters of taste",
+      "created_at": "2026-01-03 16:03:28",
+      "enabled": 1
+    },
+    {
+      "id": 597,
+      "deck_id": 31,
+      "question": "dissemble",
+      "answer": "hide or misrepresent one's true feelings or beliefs",
+      "created_at": "2026-01-03 16:03:28",
+      "enabled": 1
+    },
+    {
+      "id": 598,
+      "deck_id": 31,
+      "question": "dogged",
+      "answer": "demonstrating tenacity and persistence",
+      "created_at": "2026-01-03 16:03:28",
+      "enabled": 1
+    },
+    {
+      "id": 599,
+      "deck_id": 31,
+      "question": "dupe",
+      "answer": "trick or fool someone",
+      "created_at": "2026-01-03 16:03:28",
+      "enabled": 1
+    },
+    {
+      "id": 600,
+      "deck_id": 31,
+      "question": "empirical",
+      "answer": "based on observation or experience",
+      "created_at": "2026-01-03 16:03:28",
+      "enabled": 1
+    },
+    {
+      "id": 601,
+      "deck_id": 31,
+      "question": "engender",
+      "answer": "produce or stimulate the development of something",
+      "created_at": "2026-01-03 16:03:28",
+      "enabled": 1
+    },
+    {
+      "id": 602,
+      "deck_id": 31,
+      "question": "entitled",
+      "answer": "assuming oneself to be deserving of special rights",
+      "created_at": "2026-01-03 16:03:28",
+      "enabled": 1
+    },
+    {
+      "id": 603,
+      "deck_id": 31,
+      "question": "pertinacious",
+      "answer": "stubbornly holding onto a belief or course of action",
+      "created_at": "2026-01-03 16:03:28",
+      "enabled": 1
+    },
+    {
+      "id": 604,
+      "deck_id": 31,
+      "question": "presumptuous",
+      "answer": "overstepping boundaries",
+      "created_at": "2026-01-03 16:03:28",
+      "enabled": 1
+    },
+    {
+      "id": 605,
+      "deck_id": 31,
+      "question": "probity",
+      "answer": "having strong ethical standards",
+      "created_at": "2026-01-03 16:03:28",
+      "enabled": 1
+    },
+    {
+      "id": 606,
+      "deck_id": 31,
+      "question": "proliferate",
+      "answer": "rapidly increase or multiply in number",
+      "created_at": "2026-01-03 16:03:28",
+      "enabled": 1
+    },
+    {
+      "id": 607,
+      "deck_id": 31,
+      "question": "specious",
+      "answer": "seemingly reasonable but actually wrong",
+      "created_at": "2026-01-03 16:03:28",
+      "enabled": 1
+    },
+    {
+      "id": 608,
+      "deck_id": 31,
+      "question": "spurious",
+      "answer": "not genuine",
+      "created_at": "2026-01-03 16:03:28",
+      "enabled": 1
+    },
+    {
+      "id": 609,
+      "deck_id": 31,
+      "question": "subvert",
+      "answer": "undermine or weaken, typically an authority",
+      "created_at": "2026-01-03 16:03:28",
+      "enabled": 1
+    },
+    {
+      "id": 610,
+      "deck_id": 31,
+      "question": "timorous",
+      "answer": "displaying nervousness; lacking confidence",
+      "created_at": "2026-01-03 16:03:28",
+      "enabled": 1
+    },
+    {
+      "id": 611,
+      "deck_id": 31,
+      "question": "tortuous",
+      "answer": "overly complicated",
+      "created_at": "2026-01-03 16:03:28",
+      "enabled": 1
+    },
+    {
+      "id": 612,
+      "deck_id": 31,
+      "question": "tractable",
+      "answer": "easily managed or controlled",
+      "created_at": "2026-01-03 16:03:28",
+      "enabled": 1
+    },
+    {
+      "id": 613,
+      "deck_id": 31,
+      "question": "transient",
+      "answer": "not lasting, enduring, permanent",
+      "created_at": "2026-01-03 16:03:28",
+      "enabled": 1
+    },
+    {
+      "id": 614,
+      "deck_id": 31,
+      "question": "ubiquitous",
+      "answer": "being everywhere at once",
+      "created_at": "2026-01-03 16:03:28",
+      "enabled": 1
+    },
+    {
+      "id": 615,
+      "deck_id": 31,
+      "question": "underscore",
+      "answer": "emphasize or show the importance of something",
+      "created_at": "2026-01-03 16:03:28",
+      "enabled": 1
+    },
+    {
+      "id": 616,
+      "deck_id": 31,
+      "question": "venal",
+      "answer": "open to bribery",
+      "created_at": "2026-01-03 16:03:28",
+      "enabled": 1
+    },
+    {
+      "id": 617,
+      "deck_id": 31,
+      "question": "venerate",
+      "answer": "regard with deep respect",
+      "created_at": "2026-01-03 16:03:28",
+      "enabled": 1
+    }
+  ],
+  "matching_high_scores": [
+    {
+      "deck_id": 18,
+      "high_score": 78,
+      "updated_at": "2025-12-25 10:05:55"
+    },
+    {
+      "deck_id": 25,
+      "high_score": 20,
+      "updated_at": "2025-12-25 14:03:54"
+    },
+    {
+      "deck_id": 31,
+      "high_score": 43,
+      "updated_at": "2026-01-03 16:10:26"
+    }
+  ]
+}
